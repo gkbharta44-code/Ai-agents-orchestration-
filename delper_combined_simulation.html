@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Delper Group: Combined Simulations</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#111827;--mut:#5b6372;--line:#d9dee7;--chip:#e8eef6;--acc:#1f4e79}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0f1420;--card:#171e2e;--ink:#e6eaf2;--mut:#9aa4b5;--line:#2a3447;--chip:#22304a;--acc:#8ab4e0}}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#171e2e;--ink:#e6eaf2;--mut:#9aa4b5;--line:#2a3447;--chip:#22304a;--acc:#8ab4e0}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
+body{display:flex;flex-direction:column;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) 0 env(safe-area-inset-left,0px)}
+header{padding:10px 12px 0;border-bottom:1px solid var(--line);background:var(--card)}
+h1{font-size:17px;margin:2px 0 8px}
+nav{display:flex;flex-wrap:wrap;gap:6px;padding-bottom:10px}
+.tab{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:8px;padding:6px 11px;cursor:pointer}
+.tab.on{background:var(--acc);border-color:var(--acc);color:#fff}
+main{flex:1;min-height:0;position:relative}
+.pane{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--bg)}
+.pane[hidden]{display:none}
+</style></head>
+<body>
+<header>
+<h1>Delper Group: Simulations</h1>
+<nav id="tabs">
+<button class="tab on" data-i="0" aria-pressed="true">Keyword-Driven Orchestration</button>
+<button class="tab" data-i="1" aria-pressed="false">Project DNA</button>
+<button class="tab" data-i="2" aria-pressed="false">Overview</button>
+<button class="tab" data-i="3" aria-pressed="false">AI Agent Orchestration</button>
+</nav>
+</header>
+<main>
+<iframe class="pane" id="pane0" title="Keyword-Driven Orchestration" srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1, viewport-fit=cover&quot;&gt;
+&lt;title&gt;Delper Group: Keyword-Driven Orchestration Simulation, Year 0 to 40&lt;/title&gt;
+&lt;style&gt;
+:root{--bg:#f6f7f9;--card:#fff;--ink:#111827;--mut:#5b6372;--line:#d9dee7;--acc:#1f4e79;--ok:#1b7a43;--warn:#b45309;--bad:#b42318;--chip:#e8eef6}
+@media (prefers-color-scheme: dark){:root:not([data-theme=&quot;light&quot;]){--bg:#0f1420;--card:#171e2e;--ink:#e6eaf2;--mut:#9aa4b5;--line:#2a3447;--acc:#8ab4e0;--ok:#4ade80;--warn:#fbbf24;--bad:#f87171;--chip:#22304a}}
+:root[data-theme=&quot;dark&quot;]{--bg:#0f1420;--card:#171e2e;--ink:#e6eaf2;--mut:#9aa4b5;--line:#2a3447;--acc:#8ab4e0;--ok:#4ade80;--warn:#fbbf24;--bad:#f87171;--chip:#22304a}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:16px}
+h1{font-size:21px;margin:6px 0 4px}
+h3{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:0 0 8px}
+.sub{color:var(--mut);margin:0 0 12px;font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button,input[type=search]{font:inherit;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:8px;padding:6px 11px;cursor:pointer}
+input[type=search]{cursor:text;min-width:180px}
+button[aria-pressed=&quot;true&quot;]{background:var(--acc);color:#fff;border-color:var(--acc)}
+input[type=range]{flex:1;min-width:180px;accent-color:var(--acc)}
+.yr{font-size:24px;font-weight:700;color:var(--acc);min-width:110px}
+.phase{font-size:17px;font-weight:700;margin:0 0 4px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.cats div{border:1px solid var(--line);border-radius:8px;padding:8px;font-size:12.5px;color:var(--mut)}
+.cats strong{display:block;font-size:19px;color:var(--ink)}
+.kwl{max-height:260px;overflow:auto;display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.kw{background:var(--chip);border-radius:999px;padding:3px 9px;font-size:12.5px;cursor:pointer;border:0;color:var(--ink)}
+.kw.new{outline:2px solid var(--acc)}
+.kw.flag{background:var(--bad);color:#fff}
+.detail{font-size:13.5px;margin-top:10px;border-left:3px solid var(--acc);padding:4px 10px}
+.loop{display:flex;flex-wrap:wrap;gap:6px}
+.step{flex:1 1 140px;border:1px solid var(--line);border-radius:8px;padding:8px;font-size:12.5px;transition:background .25s}
+.step b{display:block;margin-bottom:2px;font-size:13px}
+.step.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.step .n{color:var(--mut)}
+.step.on .n{color:#e6eefa}
+.arrow{align-self:center;color:var(--mut)}
+.note{border-left:3px solid var(--warn);padding:6px 10px;margin-top:10px;font-size:13.5px}
+.note.bad{border-color:var(--bad)}.note.ok{border-color:var(--ok)}
+ul{margin:4px 0 0 18px;padding:0;font-size:13.5px}
+.foot{color:var(--mut);font-size:12px;margin-top:8px}
+&lt;/style&gt;&lt;/head&gt;
+&lt;body&gt;&lt;div class=&quot;wrap&quot;&gt;
+&lt;h1&gt;Delper Group: keyword-driven orchestration, Year 0 to 40&lt;/h1&gt;
+&lt;p class=&quot;sub&quot;&gt;Every keyword comes from the keyword lines of the executive summary&#x27;s business-process sections. Each keyword becomes active in the year the document ties it to (for example Iron Nexus and DSCR from Year 8, Make in India from Year 23, payoff from Year 30). Illustrative, not a forecast.&lt;/p&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+ &lt;div class=&quot;row&quot;&gt;
+  &lt;button id=&quot;play&quot;&gt;Play&lt;/button&gt;
+  &lt;input id=&quot;yr&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;40&quot; value=&quot;0&quot; aria-label=&quot;Year&quot;&gt;
+  &lt;div class=&quot;yr&quot; id=&quot;yrLabel&quot;&gt;Year 0&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class=&quot;row&quot; style=&quot;margin-top:10px&quot;&gt;
+  &lt;span class=&quot;foot&quot;&gt;Scenario:&lt;/span&gt;
+  &lt;button id=&quot;scBase&quot; aria-pressed=&quot;true&quot;&gt;Base case&lt;/button&gt;
+  &lt;button id=&quot;scShort&quot; aria-pressed=&quot;false&quot;&gt;Margin shortfall, Y15 to 22&lt;/button&gt;
+  &lt;span class=&quot;foot&quot;&gt;Parameters:&lt;/span&gt;
+  &lt;button id=&quot;pConf&quot; aria-pressed=&quot;true&quot;&gt;Confirmed&lt;/button&gt;
+  &lt;button id=&quot;pUnconf&quot; aria-pressed=&quot;false&quot;&gt;Unconfirmed&lt;/button&gt;
+ &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+ &lt;div class=&quot;phase&quot; id=&quot;phase&quot;&gt;&lt;/div&gt;
+ &lt;p id=&quot;desc&quot; style=&quot;margin:0 0 10px&quot;&gt;&lt;/p&gt;
+ &lt;div class=&quot;cats&quot; id=&quot;cats&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+ &lt;h3&gt;Orchestration loop: keywords active in each step&lt;/h3&gt;
+ &lt;div class=&quot;loop&quot; id=&quot;loop&quot;&gt;
+  &lt;div class=&quot;step&quot; data-s=&quot;0&quot;&gt;&lt;b&gt;1. Agent proposes&lt;/b&gt;&lt;span class=&quot;n&quot; id=&quot;n0&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;arrow&quot;&gt;&amp;rarr;&lt;/div&gt;
+  &lt;div class=&quot;step&quot; data-s=&quot;1&quot;&gt;&lt;b&gt;2. Register and risk check&lt;/b&gt;&lt;span class=&quot;n&quot; id=&quot;n1&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;arrow&quot;&gt;&amp;rarr;&lt;/div&gt;
+  &lt;div class=&quot;step&quot; data-s=&quot;2&quot;&gt;&lt;b&gt;3. Workflow&lt;/b&gt;&lt;span class=&quot;n&quot; id=&quot;n2&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;arrow&quot;&gt;&amp;rarr;&lt;/div&gt;
+  &lt;div class=&quot;step&quot; data-s=&quot;3&quot;&gt;&lt;b&gt;4. Fail-closed gate&lt;/b&gt;&lt;span class=&quot;n&quot; id=&quot;n3&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;arrow&quot;&gt;&amp;rarr;&lt;/div&gt;
+  &lt;div class=&quot;step&quot; data-s=&quot;4&quot;&gt;&lt;b&gt;5. Settle&lt;/b&gt;&lt;span class=&quot;n&quot; id=&quot;n4&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class=&quot;foot&quot; id=&quot;stepKw&quot; style=&quot;margin-top:8px&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;grid&quot;&gt;
+ &lt;div class=&quot;card&quot;&gt;
+  &lt;h3&gt;Active keywords this year&lt;/h3&gt;
+  &lt;div class=&quot;row&quot;&gt;&lt;input type=&quot;search&quot; id=&quot;q&quot; placeholder=&quot;Filter keywords&quot;&gt;&lt;span class=&quot;foot&quot; id=&quot;count&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;kwl&quot; id=&quot;kwl&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;detail&quot; id=&quot;detail&quot;&gt;Click a keyword to see its category, the year it activates, and its source section.&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class=&quot;card&quot;&gt;
+  &lt;h3&gt;Debt and covenant (model figures)&lt;/h3&gt;
+  &lt;div id=&quot;debt&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;note&quot; id=&quot;note&quot;&gt;&lt;/div&gt;
+ &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;&lt;h3&gt;Human control points this year&lt;/h3&gt;&lt;ul id=&quot;human&quot;&gt;&lt;/ul&gt;&lt;/div&gt;
+&lt;p class=&quot;foot&quot;&gt;Source: keyword lines of the executive summary (sections 2, 6 to 9, 13, 14, 18 to 23, 22A to 22G, 23 Process App). Activation years come from the document&#x27;s own dates; terms with no stated date are live from Year 1, the year the orchestration setup is funded. Years 38 to 40 are outside the model.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+const PACK={&quot;rows&quot;: [[&quot;$35.65M margin&quot;, 3, 1, 27], [&quot;000 sq ft&quot;, 3, 1, 13], [&quot;000 TPS&quot;, 3, 1, 9], [&quot;1 Gbps&quot;, 3, 1, 12], [&quot;1% buy&quot;, 3, 1, 4], [&quot;1.998T&quot;, 3, 1, 4], [&quot;17% tax&quot;, 3, 1, 31], [&quot;2% roll&quot;, 3, 1, 4], [&quot;24/7&quot;, 3, 1, 1], [&quot;30 agents&quot;, 0, 1, 22], [&quot;36 agents&quot;, 0, 1, 18], [&quot;365 days&quot;, 3, 1, 11], [&quot;6B buyers&quot;, 3, 1, 28], [&quot;86% LTV&quot;, 1, 1, 5], [&quot;9% appreciation&quot;, 3, 1, 4], [&quot;advance fee&quot;, 2, 1, 28], [&quot;advertising&quot;, 2, 1, 1], [&quot;Aegis&quot;, 2, 1, 28], [&quot;Aegis ARR&quot;, 2, 1, 23], [&quot;affordability&quot;, 1, 1, 5], [&quot;after-tax&quot;, 3, 1, 31], [&quot;agent memory&quot;, 0, 1, 19], [&quot;agent parameters&quot;, 0, 1, 18], [&quot;agent spend&quot;, 0, 1, 24], [&quot;agents&quot;, 0, 1, 15], [&quot;AI ethics&quot;, 3, 1, 2], [&quot;Allianz&quot;, 1, 1, 25], [&quot;allocation&quot;, 3, 1, 24], [&quot;APT defence&quot;, 3, 1, 33], [&quot;audit&quot;, 3, 1, 33], [&quot;audit log&quot;, 3, 1, 2], [&quot;audit log storage&quot;, 3, 1, 12], [&quot;backup power&quot;, 3, 1, 13], [&quot;bandwidth&quot;, 3, 1, 12], [&quot;base equity&quot;, 3, 1, 27], [&quot;beneficial ownership&quot;, 3, 1, 0], [&quot;Bengaluru&quot;, 3, 1, 13], [&quot;Big Four&quot;, 3, 1, 9], [&quot;bondholder reporting&quot;, 1, 1, 15], [&quot;broadcaster&quot;, 2, 1, 1], [&quot;bulk payment security&quot;, 2, 1, 25], [&quot;bulk trade&quot;, 2, 1, 28], [&quot;business process&quot;, 3, 1, 20], [&quot;capital ask&quot;, 3, 1, 27], [&quot;co-brand&quot;, 2, 1, 6], [&quot;collections&quot;, 1, 1, 15], [&quot;consumer lending&quot;, 3, 1, 33], [&quot;consumer loan interest&quot;, 1, 1, 23], [&quot;context layer&quot;, 0, 1, 19], [&quot;context poisoning&quot;, 0, 1, 19], [&quot;contract intelligence&quot;, 3, 1, 16], [&quot;contract lifecycle&quot;, 3, 1, 33], [&quot;control architecture&quot;, 3, 1, 20], [&quot;control plane&quot;, 0, 1, 14], [&quot;controls&quot;, 3, 1, 8], [&quot;customs&quot;, 3, 1, 17], [&quot;dark factory&quot;, 3, 1, 32], [&quot;data residency&quot;, 3, 1, 2], [&quot;Delper Process App&quot;, 3, 1, 26], [&quot;distributor margin&quot;, 2, 1, 28], [&quot;DPDP Act 2023&quot;, 3, 1, 13], [&quot;DPR&quot;, 2, 1, 4], [&quot;DPR dual-token rail&quot;, 2, 1, 20], [&quot;DPR token&quot;, 2, 1, 33], [&quot;DPR vault&quot;, 1, 1, 15], [&quot;DPR-Pay&quot;, 2, 1, 4], [&quot;DPR-Vault&quot;, 1, 1, 4], [&quot;dual approval&quot;, 3, 1, 25], [&quot;eCPM&quot;, 3, 1, 28], [&quot;EN 590 diesel&quot;, 3, 1, 27], [&quot;energy&quot;, 3, 1, 16], [&quot;escrow&quot;, 1, 1, 8], [&quot;estimate&quot;, 3, 1, 27], [&quot;execution gate&quot;, 0, 1, 20], [&quot;export controls&quot;, 3, 1, 17], [&quot;EY&quot;, 3, 1, 9], [&quot;fail-closed gate&quot;, 0, 1, 20], [&quot;family income&quot;, 3, 1, 5], [&quot;features&quot;, 3, 1, 33], [&quot;Forcepoint&quot;, 0, 1, 14], [&quot;four initiatives&quot;, 3, 1, 6], [&quot;gap agents&quot;, 0, 1, 16], [&quot;gap analysis&quot;, 3, 1, 22], [&quot;gate delay&quot;, 0, 1, 23], [&quot;gates&quot;, 0, 1, 3], [&quot;global project&quot;, 3, 1, 17], [&quot;global trade&quot;, 2, 1, 16], [&quot;governance&quot;, 3, 1, 33], [&quot;GPU&quot;, 3, 1, 10], [&quot;group business process&quot;, 3, 1, 33], [&quot;guardrails&quot;, 3, 1, 8], [&quot;headcount&quot;, 2, 1, 11], [&quot;household&quot;, 3, 1, 5], [&quot;HS codes&quot;, 3, 1, 17], [&quot;human oversight&quot;, 3, 1, 2], [&quot;Hyperledger&quot;, 0, 1, 9], [&quot;illustrative&quot;, 3, 1, 23], [&quot;incorporation&quot;, 3, 1, 3], [&quot;infrastructure&quot;, 3, 1, 16], [&quot;initial capital&quot;, 3, 1, 27], [&quot;initial capital required&quot;, 3, 1, 27], [&quot;inspection&quot;, 3, 1, 25], [&quot;internet&quot;, 3, 1, 12], [&quot;investor brief&quot;, 3, 1, 22], [&quot;Jira&quot;, 0, 1, 14], [&quot;key performance indicator&quot;, 3, 1, 21], [&quot;kill switch&quot;, 0, 1, 2], [&quot;Koramangala&quot;, 3, 1, 13], [&quot;KPI&quot;, 3, 1, 21], [&quot;KPIs&quot;, 3, 1, 23], [&quot;KYB&quot;, 2, 1, 33], [&quot;KYC&quot;, 2, 1, 33], [&quot;launch phases&quot;, 3, 1, 33], [&quot;launch plan&quot;, 3, 1, 3], [&quot;ledger&quot;, 3, 1, 31], [&quot;lien&quot;, 3, 1, 7], [&quot;live channel&quot;, 2, 1, 27], [&quot;Live TV&quot;, 2, 1, 28], [&quot;loan-to-value&quot;, 1, 1, 7], [&quot;manufacturing&quot;, 3, 1, 16], [&quot;margin call&quot;, 3, 1, 7], [&quot;master AI orchestrator&quot;, 0, 1, 22], [&quot;media&quot;, 3, 1, 22], [&quot;media and broadcasting&quot;, 2, 1, 16], [&quot;metrics&quot;, 3, 1, 21], [&quot;MuleSoft&quot;, 0, 1, 14], [&quot;N+1&quot;, 3, 1, 12], [&quot;network&quot;, 3, 1, 10], [&quot;off track&quot;, 3, 1, 21], [&quot;office&quot;, 3, 1, 13], [&quot;on track&quot;, 3, 1, 21], [&quot;on-call&quot;, 3, 1, 11], [&quot;onboarding&quot;, 2, 1, 33], [&quot;one ledger&quot;, 3, 1, 6], [&quot;operating cost&quot;, 3, 1, 27], [&quot;operating revenue&quot;, 2, 1, 31], [&quot;operations room&quot;, 3, 1, 13], [&quot;opt-out&quot;, 3, 1, 2], [&quot;orchestration&quot;, 0, 1, 14], [&quot;orchestration cost&quot;, 0, 1, 24], [&quot;orchestration hardware&quot;, 0, 1, 10], [&quot;orchestration setup&quot;, 0, 1, 27], [&quot;orchestration team&quot;, 0, 1, 11], [&quot;orchestrator&quot;, 0, 1, 14], [&quot;order flow&quot;, 3, 1, 32], [&quot;overdraft&quot;, 3, 1, 5], [&quot;owner&quot;, 3, 1, 14], [&quot;palm oil&quot;, 3, 1, 27], [&quot;phases&quot;, 3, 1, 3], [&quot;platform engineers&quot;, 3, 1, 11], [&quot;pool&quot;, 3, 1, 31], [&quot;pool income&quot;, 3, 1, 31], [&quot;pre-shipment inspection&quot;, 3, 1, 17], [&quot;pre-shipment margin&quot;, 3, 1, 27], [&quot;prepayment&quot;, 1, 1, 15], [&quot;process app&quot;, 3, 1, 26], [&quot;process gate&quot;, 0, 1, 26], [&quot;procurement&quot;, 3, 1, 16], [&quot;prototype&quot;, 3, 1, 26], [&quot;provenance&quot;, 0, 1, 19], [&quot;PwC&quot;, 3, 1, 9], [&quot;quality inspection&quot;, 3, 1, 17], [&quot;quarantine&quot;, 0, 1, 19], [&quot;RACI&quot;, 3, 1, 14], [&quot;reconciliation&quot;, 2, 1, 33], [&quot;refunds&quot;, 2, 1, 33], [&quot;repayment&quot;, 3, 1, 5], [&quot;reserve&quot;, 3, 1, 27], [&quot;resilience&quot;, 3, 1, 10], [&quot;retention&quot;, 3, 1, 19], [&quot;revenue&quot;, 2, 1, 24], [&quot;revenue levers&quot;, 2, 1, 23], [&quot;risk exposure&quot;, 3, 1, 24], [&quot;rollback&quot;, 0, 1, 19], [&quot;sales outreach&quot;, 2, 1, 33], [&quot;Salesforce&quot;, 0, 1, 14], [&quot;SAP S/4HANA&quot;, 0, 1, 9], [&quot;scope of work&quot;, 3, 1, 22], [&quot;scorecard&quot;, 3, 1, 21], [&quot;secure room&quot;, 3, 1, 13], [&quot;sensitivity&quot;, 3, 1, 23], [&quot;SentraMesh&quot;, 0, 1, 14], [&quot;server size&quot;, 3, 1, 12], [&quot;settlement&quot;, 2, 1, 33], [&quot;settlement cycle&quot;, 2, 1, 21], [&quot;SGS 3PQC&quot;, 3, 1, 17], [&quot;six-layer lending&quot;, 3, 1, 4], [&quot;skills&quot;, 3, 1, 11], [&quot;SOC&quot;, 3, 1, 11], [&quot;sovereign governance&quot;, 3, 1, 20], [&quot;sponsored data&quot;, 2, 1, 1], [&quot;strategic intelligence&quot;, 3, 1, 16], [&quot;support&quot;, 2, 1, 33], [&quot;system of record&quot;, 3, 1, 20], [&quot;take rate&quot;, 2, 1, 23], [&quot;targets&quot;, 3, 1, 21], [&quot;tax set-aside&quot;, 3, 1, 15], [&quot;taxes&quot;, 3, 1, 4], [&quot;token scenario&quot;, 2, 1, 4], [&quot;top-up&quot;, 3, 1, 7], [&quot;trade finance&quot;, 2, 1, 16], [&quot;training&quot;, 3, 1, 33], [&quot;transaction gate&quot;, 0, 1, 26], [&quot;treasury&quot;, 3, 1, 33], [&quot;treasury payment&quot;, 3, 1, 15], [&quot;turnover&quot;, 3, 1, 4], [&quot;use of funds&quot;, 3, 1, 27], [&quot;value&quot;, 3, 1, 24], [&quot;vault&quot;, 1, 1, 7], [&quot;workforce&quot;, 3, 1, 22], [&quot;workforce and training&quot;, 3, 1, 16], [&quot;WORM&quot;, 3, 1, 12], [&quot;Year 1&quot;, 3, 1, 27], [&quot;GMV&quot;, 2, 7, 23], [&quot;retail&quot;, 2, 7, 28], [&quot;retail marketplace&quot;, 2, 7, 33], [&quot;A14&quot;, 0, 8, 15], [&quot;A15&quot;, 0, 8, 15], [&quot;A16&quot;, 0, 8, 15], [&quot;A17&quot;, 0, 8, 15], [&quot;A18&quot;, 0, 8, 15], [&quot;A19&quot;, 0, 8, 15], [&quot;A20&quot;, 0, 8, 15], [&quot;A21&quot;, 0, 8, 15], [&quot;A22&quot;, 0, 8, 15], [&quot;A23&quot;, 0, 8, 15], [&quot;balances&quot;, 3, 8, 30], [&quot;bond schedule&quot;, 1, 8, 15], [&quot;covenant&quot;, 1, 8, 29], [&quot;debt retirement&quot;, 1, 8, 30], [&quot;debt service&quot;, 1, 8, 29], [&quot;DSCR&quot;, 1, 8, 33], [&quot;DSCR alert&quot;, 1, 8, 8], [&quot;DSCR early warning&quot;, 1, 8, 15], [&quot;DSCR target&quot;, 1, 8, 21], [&quot;Iron Nexus&quot;, 1, 8, 33], [&quot;Iron Nexus balance&quot;, 1, 8, 30], [&quot;Iron Nexus tolls&quot;, 1, 8, 23], [&quot;payment lock&quot;, 1, 8, 8], [&quot;interest only&quot;, 1, 23, 29], [&quot;Make in India&quot;, 1, 23, 33], [&quot;Make in India balance&quot;, 1, 23, 30], [&quot;Make in India sales&quot;, 1, 23, 23], [&quot;debt payoff&quot;, 1, 30, 15], [&quot;P&amp;I&quot;, 1, 30, 29], [&quot;payoff&quot;, 1, 30, 30], [&quot;Year 37&quot;, 3, 30, 15]], &quot;sources&quot;: [&quot;13. Global Onboarding&quot;, &quot;14. Global Live Channel&quot;, &quot;15. AI Ethics and Governance&quot;, &quot;16. Launch Master Plan&quot;, &quot;18. DPR Dual-Token Economy&quot;, &quot;19. Consumer Lending: Make i&quot;, &quot;2. The Integrated Solution: &quot;, &quot;20. Vault, Lien and Overdraf&quot;, &quot;21. Guardrails by Business P&quot;, &quot;22. Governance, Guardrails a&quot;, &quot;22A-2. Indicative Hardware a&quot;, &quot;22A-3. Orchestration Team: S&quot;, &quot;22A-4. Server Size and Inter&quot;, &quot;22A-5. Office Building for t&quot;, &quot;22A. Orchestration Layers an&quot;, &quot;22B-2. Agents for Debt Payof&quot;, &quot;22B-3. Gap Agents from the 3&quot;, &quot;22B-4. Global Project Agents&quot;, &quot;22B. AI Agent Parameter Regi&quot;, &quot;22B. Agent Context Layer&quot;, &quot;22C. Business Process and Co&quot;, &quot;22D. Key Performance Indicat&quot;, &quot;22E. 30-Agent Scope of Work:&quot;, &quot;22F. Agent Revenue Levers an&quot;, &quot;22G. Agent Spend, Revenue an&quot;, &quot;23. Bulk Payment Security&quot;, &quot;23. Delper Process App&quot;, &quot;4. Capital Ask, Equity Flows&quot;, &quot;6. Operating Revenue Engines&quot;, &quot;7. Macro Financing: Iron Nex&quot;, &quot;8. Debt Retirement Schedule&quot;, &quot;9. Consolidated Cash Allocat&quot;, &quot;Delper Group Business Proces&quot;, &quot;Features of the Group Busine&quot;]};
+const KW=PACK.rows.map(r=&gt;({k:r[0],c:r[1],y:r[2],s:PACK.sources[r[3]]}));
+const CATS=[&quot;Orchestration&quot;,&quot;Debt and treasury&quot;,&quot;Business flows&quot;,&quot;Controls and governance&quot;];
+const PH=[
+ {f:0,t:0,n:&quot;Setup&quot;,d:&quot;Orchestration setup is funded in Year 1 in the capital plan. No keyword is live before Year 1.&quot;,h:[&quot;Joint approval of the agent register by the CTO and GK Bharta&quot;]},
+ {f:1,t:7,n:&quot;Launch and scale&quot;,d:&quot;Onboarding, settlement, sales and control keywords go live. Retail GMV reaches its Year 7 target.&quot;,h:[&quot;Human approval before outbound sales&quot;,&quot;Dual sign-off above threshold&quot;]},
+ {f:8,t:14,n:&quot;Iron Nexus bond&quot;,d:&quot;Iron Nexus and DSCR keywords activate in Year 8. The debt agents hold the schedule for Years 8 to 22.&quot;,h:[&quot;Finance team decides each payment&quot;,&quot;Deterministic gate releases it&quot;]},
+ {f:15,t:22,n:&quot;Margin-critical years&quot;,d:&quot;DSCR, covenant and collections keywords are watched closely. The model&#x27;s lowest DSCR is 4.64 before operating costs and 1.99 after 10%.&quot;,h:[&quot;Finance decides any response to a shortfall&quot;,&quot;CFO review of covenant position&quot;]},
+ {f:23,t:29,n:&quot;Make in India bond&quot;,d:&quot;Make in India and interest-only keywords activate in Year 23. Interest-only runs to Year 29.&quot;,h:[&quot;Prepayment only with approval&quot;]},
+ {f:30,t:37,n:&quot;Repayment&quot;,d:&quot;P&amp;I and payoff keywords activate in Year 30. The model&#x27;s P&amp;I is $8.10T a year through Year 37.&quot;,h:[&quot;CFO review of each covenant report&quot;,&quot;Big Four audit (PwC, EY)&quot;]},
+ {f:38,t:40,n:&quot;Beyond the model&quot;,d:&quot;Outside the document&#x27;s figures. Any numbers would need new assumptions.&quot;,h:[&quot;To be defined&quot;]}
+];
+const STEPS=[/agent|A\d\d|orchestrat|owner/i,/sentra|forcepoint|register|risk|threshold|agent parameter|control plane/i,/salesforce|mulesoft|onboard|sales|support|settlement|chatbot|outreach/i,/gate|guardrail|payment lock|dscr alert|dual|escrow|approval/i,/sap|hyperledger|ledger|escrow|system of record|dpr/i];
+const $=id=&gt;document.getElementById(id);
+let year=0,scen=&quot;base&quot;,conf=true,timer=null,stepI=0,stepT=null,openKw=null;
+const phaseOf=y=&gt;PH.find(p=&gt;y&gt;=p.f&amp;&amp;y&lt;=p.t);
+function active(y){
+  let a=KW.filter(k=&gt;k.y&lt;=y);
+  if(scen===&quot;short&quot;&amp;&amp;y&gt;=15&amp;&amp;y&lt;=22) a=a.concat([{k:&quot;DSCR alert&quot;,c:1,y:15,s:&quot;7. Macro Financing&quot;,flag:1}]);
+  return a;
+}
+function render(){
+  const p=phaseOf(year), a=active(year), q=$(&quot;q&quot;).value.trim().toLowerCase();
+  $(&quot;yrLabel&quot;).textContent=&quot;Year &quot;+year; $(&quot;phase&quot;).textContent=p.n; $(&quot;desc&quot;).textContent=p.d;
+  $(&quot;cats&quot;).innerHTML=CATS.map((c,i)=&gt;`&lt;div&gt;${c}&lt;strong&gt;${a.filter(k=&gt;k.c===i).length}&lt;/strong&gt;&lt;/div&gt;`).join(&quot;&quot;);
+  const shown=a.filter(k=&gt;!q||k.k.toLowerCase().includes(q));
+  $(&quot;count&quot;).textContent=`${shown.length} of ${a.length} live`;
+  $(&quot;kwl&quot;).innerHTML=shown.slice(0,400).map(k=&gt;{
+    const cls=[&quot;kw&quot;]; if(k.y===year) cls.push(&quot;new&quot;); if(k.flag) cls.push(&quot;flag&quot;);
+    return `&lt;button class=&quot;${cls.join(&quot; &quot;)}&quot; data-k=&quot;${k.k.replace(/&quot;/g,&quot;&amp;quot;&quot;)}&quot;&gt;${k.k}&lt;/button&gt;`;}).join(&quot;&quot;)||&#x27;&lt;span class=&quot;foot&quot;&gt;No match.&lt;/span&gt;&#x27;;
+  STEPS.forEach((re,i)=&gt;{
+    const hits=a.filter(k=&gt;re.test(k.k));
+    $(&quot;n&quot;+i).textContent=hits.length+&quot; keywords: &quot;+hits.slice(0,3).map(k=&gt;k.k).join(&quot;, &quot;)+(hits.length&gt;3?&quot;…&quot;:&quot;&quot;);
+  });
+  $(&quot;human&quot;).innerHTML=p.h.map(x=&gt;`&lt;li&gt;${x}&lt;/li&gt;`).join(&quot;&quot;);
+  const debt=[];
+  if(year&gt;=8&amp;&amp;year&lt;=22) debt.push([&quot;Iron Nexus schedule&quot;,&quot;Years 8 to 22&quot;]);
+  if(year&gt;=15&amp;&amp;year&lt;=22) debt.push([&quot;Lowest DSCR, before opex&quot;,&quot;4.64 (covenant 1.75x)&quot;],[&quot;Lowest DSCR, after 10% opex&quot;,&quot;1.99 (covenant 1.75x)&quot;]);
+  if(year&gt;=23&amp;&amp;year&lt;=29) debt.push([&quot;Interest-only&quot;,&quot;$1.71T a year&quot;]);
+  if(year&gt;=30&amp;&amp;year&lt;=37) debt.push([&quot;Principal and interest&quot;,&quot;$8.10T a year&quot;]);
+  $(&quot;debt&quot;).innerHTML=debt.length?debt.map(d=&gt;`&lt;div class=&quot;row&quot; style=&quot;justify-content:space-between;border-bottom:1px solid var(--line);padding:5px 0&quot;&gt;&lt;span&gt;${d[0]}&lt;/span&gt;&lt;strong&gt;${d[1]}&lt;/strong&gt;&lt;/div&gt;`).join(&quot;&quot;):&#x27;&lt;span class=&quot;foot&quot;&gt;No debt flow in this year.&lt;/span&gt;&#x27;;
+  let note=&quot;&quot;,cls=&quot;note&quot;;
+  if(!conf){cls=&quot;note bad&quot;;note=&quot;Six proposed agent parameters are unconfirmed. In this view the agents monitor and report but do not act.&quot;;}
+  else if(scen===&quot;short&quot;&amp;&amp;year&gt;=15&amp;&amp;year&lt;=22){cls=&quot;note bad&quot;;note=&quot;Shortfall: the DSCR alert keyword fires at least 12 months ahead. The agents cannot close the gap; the response is a finance decision the document does not model.&quot;;}
+  else if(year&gt;=15&amp;&amp;year&lt;=22){cls=&quot;note ok&quot;;note=&quot;Base case: both DSCR readings stay above the 1.75x covenant.&quot;;}
+  $(&quot;note&quot;).className=cls; $(&quot;note&quot;).textContent=note;
+  if(openKw){const k=KW.find(x=&gt;x.k===openKw)||a.find(x=&gt;x.k===openKw); if(k) showDetail(k);}
+}
+function showDetail(k){
+  $(&quot;detail&quot;).innerHTML=`&lt;b&gt;${k.k}&lt;/b&gt; · ${CATS[k.c]} · activates in Year ${k.y}${k.flag?&quot; · scenario flag&quot;:&quot;&quot;}&lt;br&gt;&lt;span class=&quot;foot&quot;&gt;Source section: ${k.s}&lt;/span&gt;`;
+}
+function tickStep(){
+  stepI=(stepI+1)%5;
+  document.querySelectorAll(&quot;.step&quot;).forEach(el=&gt;el.classList.toggle(&quot;on&quot;,+el.dataset.s===stepI));
+}
+function setPlay(on){
+  $(&quot;play&quot;).textContent=on?&quot;Pause&quot;:&quot;Play&quot;;
+  $(&quot;play&quot;).setAttribute(&quot;aria-pressed&quot;,String(on));
+  clearInterval(timer); clearInterval(stepT);
+  if(on){timer=setInterval(()=&gt;{year=year&gt;=40?0:year+1;$(&quot;yr&quot;).value=year;render()},900);stepT=setInterval(tickStep,450);}
+  else document.querySelectorAll(&quot;.step&quot;).forEach(el=&gt;el.classList.remove(&quot;on&quot;));
+}
+const pair=(a,b,on)=&gt;{$(a).setAttribute(&quot;aria-pressed&quot;,&quot;true&quot;);$(b).setAttribute(&quot;aria-pressed&quot;,&quot;false&quot;);};
+$(&quot;play&quot;).onclick=()=&gt;setPlay(!timer);
+$(&quot;yr&quot;).oninput=e=&gt;{year=+e.target.value;render()};
+$(&quot;q&quot;).oninput=render;
+$(&quot;kwl&quot;).onclick=e=&gt;{const b=e.target.closest(&quot;button[data-k]&quot;); if(!b) return; openKw=b.dataset.k; const k=KW.find(x=&gt;x.k===openKw)||{k:openKw,c:0,y:0,s:&quot;Scenario flag&quot;,flag:1}; showDetail(k);};
+$(&quot;scBase&quot;).onclick=()=&gt;{scen=&quot;base&quot;;pair(&quot;scBase&quot;,&quot;scShort&quot;);render()};
+$(&quot;scShort&quot;).onclick=()=&gt;{scen=&quot;short&quot;;pair(&quot;scShort&quot;,&quot;scBase&quot;);render()};
+$(&quot;pConf&quot;).onclick=()=&gt;{conf=true;pair(&quot;pConf&quot;,&quot;pUnconf&quot;);render()};
+$(&quot;pUnconf&quot;).onclick=()=&gt;{conf=false;pair(&quot;pUnconf&quot;,&quot;pConf&quot;);render()};
+render();
+&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+" loading="eager"></iframe>
+<iframe class="pane" id="pane1" title="Project DNA" srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1, viewport-fit=cover&quot;&gt;
+&lt;title&gt;Project DNA: Year-wise Workflow Simulation, Years 1 to 37&lt;/title&gt;
+&lt;meta name=&quot;claude:search&quot; content=&quot;Interactive simulation of Delper Group Project DNA, the year-wise workflow map for Years 1 to 37 across four bases: Adenine capital and assets, Thymine trade and operations, Cytosine controls and compliance, Guanine growth and value, with pool income.&quot;&gt;
+&lt;style&gt;
+:root{--bg:#f6f7f9;--card:#fff;--ink:#111827;--mut:#5b6372;--line:#d9dee7;--acc:#1f4e79;--chip:#e8eef6;--A:#2563eb;--T:#16a34a;--C:#d97706;--G:#9333ea}
+@media (prefers-color-scheme: dark){:root:not([data-theme=&quot;light&quot;]){--bg:#0f1420;--card:#171e2e;--ink:#e6eaf2;--mut:#9aa4b5;--line:#2a3447;--acc:#8ab4e0;--chip:#22304a;--A:#60a5fa;--T:#4ade80;--C:#fbbf24;--G:#c084fc}}
+:root[data-theme=&quot;dark&quot;]{--bg:#0f1420;--card:#171e2e;--ink:#e6eaf2;--mut:#9aa4b5;--line:#2a3447;--acc:#8ab4e0;--chip:#22304a;--A:#60a5fa;--T:#4ade80;--C:#fbbf24;--G:#c084fc}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:16px}
+h1{font-size:21px;margin:6px 0 4px}
+h3{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:0 0 8px}
+.sub{color:var(--mut);margin:0 0 12px;font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font:inherit;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:8px;padding:6px 11px;cursor:pointer}
+button[aria-pressed=&quot;true&quot;]{background:var(--acc);color:#fff;border-color:var(--acc)}
+input[type=range]{flex:1;min-width:180px;accent-color:var(--acc)}
+.yr{font-size:24px;font-weight:700;color:var(--acc);min-width:110px}
+.phase{font-size:17px;font-weight:700;margin:0 0 4px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+.base{border:1px solid var(--line);border-left:5px solid var(--c);border-radius:8px;padding:10px}
+.base b{display:block;color:var(--c);font-size:13px;margin-bottom:4px}
+.base p{margin:0;font-size:14px}
+svg text{fill:var(--mut);font-size:11px}
+.foot{color:var(--mut);font-size:12px;margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th,td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:left;vertical-align:top}
+tr.cur td{background:var(--chip)}
+.tblwrap{max-height:340px;overflow:auto}
+&lt;/style&gt;&lt;/head&gt;
+&lt;body&gt;&lt;div class=&quot;wrap&quot;&gt;
+&lt;h1&gt;Project DNA: year-wise workflow, Years 1 to 37&lt;/h1&gt;
+&lt;p class=&quot;sub&quot;&gt;Each year&#x27;s work is sorted into four bases: A (capital and assets), T (trade and operations), C (controls and compliance), G (growth and value). Built from the Year-wise Workflow Map in the executive summary. Illustrative, not a forecast.&lt;/p&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+ &lt;div class=&quot;row&quot;&gt;
+  &lt;button id=&quot;play&quot;&gt;Play&lt;/button&gt;
+  &lt;input id=&quot;yr&quot; type=&quot;range&quot; min=&quot;1&quot; max=&quot;37&quot; value=&quot;1&quot; aria-label=&quot;Year&quot;&gt;
+  &lt;div class=&quot;yr&quot; id=&quot;yrLabel&quot;&gt;Year 1&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class=&quot;phase&quot; id=&quot;phase&quot; style=&quot;margin-top:10px&quot;&gt;&lt;/div&gt;
+ &lt;div class=&quot;foot&quot; id=&quot;phaseDesc&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+ &lt;h3&gt;The four bases in this year&lt;/h3&gt;
+ &lt;div class=&quot;grid&quot;&gt;
+  &lt;div class=&quot;base&quot; style=&quot;--c:var(--A)&quot;&gt;&lt;b&gt;A · Adenine: capital and assets&lt;/b&gt;&lt;p id=&quot;bA&quot;&gt;&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;base&quot; style=&quot;--c:var(--T)&quot;&gt;&lt;b&gt;T · Thymine: trade and operations&lt;/b&gt;&lt;p id=&quot;bT&quot;&gt;&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;base&quot; style=&quot;--c:var(--C)&quot;&gt;&lt;b&gt;C · Cytosine: controls and compliance&lt;/b&gt;&lt;p id=&quot;bC&quot;&gt;&lt;/p&gt;&lt;/div&gt;
+  &lt;div class=&quot;base&quot; style=&quot;--c:var(--G)&quot;&gt;&lt;b&gt;G · Guanine: growth and value&lt;/b&gt;&lt;p id=&quot;bG&quot;&gt;&lt;/p&gt;&lt;/div&gt;
+ &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+ &lt;h3&gt;Pool income, $T (from the map)&lt;/h3&gt;
+ &lt;svg id=&quot;chart&quot; viewBox=&quot;0 0 640 230&quot; width=&quot;100%&quot; role=&quot;img&quot; aria-label=&quot;Pool income by year&quot;&gt;&lt;/svg&gt;
+ &lt;div class=&quot;foot&quot;&gt;Years 8 and 30 show total revenue in the map, not pool income, so they have no point. Year 37 is the last year in the map.&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+ &lt;div class=&quot;row&quot; style=&quot;justify-content:space-between&quot;&gt;&lt;h3 style=&quot;margin:0&quot;&gt;Full map&lt;/h3&gt;&lt;button id=&quot;tbl&quot; aria-pressed=&quot;false&quot;&gt;Show all 37 years&lt;/button&gt;&lt;/div&gt;
+ &lt;div class=&quot;tblwrap&quot; id=&quot;tblWrap&quot; style=&quot;display:none&quot;&gt;&lt;table id=&quot;tbody&quot;&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;p class=&quot;foot&quot;&gt;Source: Project DNA: Year-wise Workflow Map and its Year A, T, C, G table in the executive summary. The phase labels are my grouping of the map&#x27;s own milestones.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+const R=[{&quot;y&quot;: 1, &quot;A&quot;: &quot;Incorporation; $15.93M capital; escrow account&quot;, &quot;T&quot;: &quot;Orchestration set up; retail and Live TV planned&quot;, &quot;C&quot;: &quot;Fail-closed gate; KYB, KYC and sanctions checks&quot;, &quot;G&quot;: &quot;Pool income $0.03T&quot;, &quot;pool&quot;: 0.03}, {&quot;y&quot;: 2, &quot;A&quot;: &quot;$35.65M reserve contribution&quot;, &quot;T&quot;: &quot;Live TV advertising and retail checkout go live&quot;, &quot;C&quot;: &quot;Opt-out enforced on every poll&quot;, &quot;G&quot;: &quot;Pool income $2.45T&quot;, &quot;pool&quot;: 2.45}, {&quot;y&quot;: 3, &quot;A&quot;: &quot;Reserve contribution&quot;, &quot;T&quot;: &quot;Aegis build completes; bulk pilot orders routed&quot;, &quot;C&quot;: &quot;Shadow mode (60-day baselining)&quot;, &quot;G&quot;: &quot;Pool income $4.16T&quot;, &quot;pool&quot;: 4.16}, {&quot;y&quot;: 4, &quot;A&quot;: &quot;Reserve contribution&quot;, &quot;T&quot;: &quot;Segmentation and guided booking for opted-in users&quot;, &quot;C&quot;: &quot;Live enforcement begins&quot;, &quot;G&quot;: &quot;Pool income $5.86T&quot;, &quot;pool&quot;: 5.86}, {&quot;y&quot;: 5, &quot;A&quot;: &quot;DPR fiat on-ramp opens; token reserve and vault&quot;, &quot;T&quot;: &quot;Escrow moves from fiat to the DPR token&quot;, &quot;C&quot;: &quot;$24.10 reserve rule; tax and licensing confirmed; QKD pilot&quot;, &quot;G&quot;: &quot;Pool income $7.56T&quot;, &quot;pool&quot;: 7.56}, {&quot;y&quot;: 6, &quot;A&quot;: &quot;Reserve contribution&quot;, &quot;T&quot;: &quot;Retail and bulk scale&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $9.27T&quot;, &quot;pool&quot;: 9.27}, {&quot;y&quot;: 7, &quot;A&quot;: &quot;Reserve contribution&quot;, &quot;T&quot;: &quot;Upgrade marketing from purchase history&quot;, &quot;C&quot;: &quot;Consent and affordability checks&quot;, &quot;G&quot;: &quot;Aegis revenue starts; retail GMV $1.496T; pool $11.03T&quot;, &quot;pool&quot;: null}, {&quot;y&quot;: 8, &quot;A&quot;: &quot;$46.00T Iron Nexus bond issued; interest-only&quot;, &quot;T&quot;: &quot;Iron Nexus logistics build-out&quot;, &quot;C&quot;: &quot;DSCR covenant tests begin&quot;, &quot;G&quot;: &quot;Total revenue $11.10T&quot;, &quot;pool&quot;: null}, {&quot;y&quot;: 9, &quot;A&quot;: &quot;Bond interest&quot;, &quot;T&quot;: &quot;Logistics build-out continues&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $11.38T&quot;, &quot;pool&quot;: 11.38}, {&quot;y&quot;: 10, &quot;A&quot;: &quot;Bond interest&quot;, &quot;T&quot;: &quot;Production plans set from bookings&quot;, &quot;C&quot;: &quot;Aegis post-quantum migration&quot;, &quot;G&quot;: &quot;Pool income $11.66T&quot;, &quot;pool&quot;: 11.66}, {&quot;y&quot;: 11, &quot;A&quot;: &quot;Bond interest&quot;, &quot;T&quot;: &quot;Operations (no separate milestone)&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $11.88T&quot;, &quot;pool&quot;: 11.88}, {&quot;y&quot;: 12, &quot;A&quot;: &quot;Bond interest&quot;, &quot;T&quot;: &quot;Operations (no separate milestone)&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $12.10T&quot;, &quot;pool&quot;: 12.1}, {&quot;y&quot;: 13, &quot;A&quot;: &quot;Bond interest&quot;, &quot;T&quot;: &quot;Operations (no separate milestone)&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $12.32T&quot;, &quot;pool&quot;: 12.32}, {&quot;y&quot;: 14, &quot;A&quot;: &quot;Interest-only period ends&quot;, &quot;T&quot;: &quot;Operations (no separate milestone)&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $12.53T&quot;, &quot;pool&quot;: 12.53}, {&quot;y&quot;: 15, &quot;A&quot;: &quot;Principal and interest begin&quot;, &quot;T&quot;: &quot;Iron Nexus tolls start ($3.71T a year)&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $16.46T&quot;, &quot;pool&quot;: 16.46}, {&quot;y&quot;: 16, &quot;A&quot;: &quot;Debt service&quot;, &quot;T&quot;: &quot;Logistics operations&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $16.46T&quot;, &quot;pool&quot;: 16.46}, {&quot;y&quot;: 17, &quot;A&quot;: &quot;Debt service&quot;, &quot;T&quot;: &quot;Logistics operations&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $16.46T&quot;, &quot;pool&quot;: 16.46}, {&quot;y&quot;: 18, &quot;A&quot;: &quot;Debt service&quot;, &quot;T&quot;: &quot;Logistics operations&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $16.46T&quot;, &quot;pool&quot;: 16.46}, {&quot;y&quot;: 19, &quot;A&quot;: &quot;Debt service&quot;, &quot;T&quot;: &quot;Logistics operations&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $16.46T&quot;, &quot;pool&quot;: 16.46}, {&quot;y&quot;: 20, &quot;A&quot;: &quot;Debt service&quot;, &quot;T&quot;: &quot;Logistics operations&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $16.46T&quot;, &quot;pool&quot;: 16.46}, {&quot;y&quot;: 21, &quot;A&quot;: &quot;Debt service&quot;, &quot;T&quot;: &quot;Logistics operations&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $16.46T&quot;, &quot;pool&quot;: 16.46}, {&quot;y&quot;: 22, &quot;A&quot;: &quot;Iron Nexus repaid by Year 22&quot;, &quot;T&quot;: &quot;Logistics operations&quot;, &quot;C&quot;: &quot;Iron Nexus cleared; gates Make in India&quot;, &quot;G&quot;: &quot;Pool income $16.46T&quot;, &quot;pool&quot;: 16.46}, {&quot;y&quot;: 23, &quot;A&quot;: &quot;$49.65T and $7.23T bonds issued; $7.23T capex&quot;, &quot;T&quot;: &quot;Dark-factory build starts (Years 23 to 29)&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $16.46T&quot;, &quot;pool&quot;: 16.46}, {&quot;y&quot;: 24, &quot;A&quot;: &quot;Capex and bond build&quot;, &quot;T&quot;: &quot;Dark-factory build&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $16.71T&quot;, &quot;pool&quot;: 16.71}, {&quot;y&quot;: 25, &quot;A&quot;: &quot;Capex and bond build&quot;, &quot;T&quot;: &quot;Dark-factory build&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $16.95T&quot;, &quot;pool&quot;: 16.95}, {&quot;y&quot;: 26, &quot;A&quot;: &quot;Capex and bond build&quot;, &quot;T&quot;: &quot;Dark-factory build&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $17.19T&quot;, &quot;pool&quot;: 17.19}, {&quot;y&quot;: 27, &quot;A&quot;: &quot;Capex and bond build&quot;, &quot;T&quot;: &quot;Dark-factory build&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $17.44T&quot;, &quot;pool&quot;: 17.44}, {&quot;y&quot;: 28, &quot;A&quot;: &quot;Capex and bond build&quot;, &quot;T&quot;: &quot;Dark-factory build&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $17.68T&quot;, &quot;pool&quot;: 17.68}, {&quot;y&quot;: 29, &quot;A&quot;: &quot;Capex and bond build&quot;, &quot;T&quot;: &quot;Dark-factory build completes; operating revenue $8.16T&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $18.52T&quot;, &quot;pool&quot;: 18.52}, {&quot;y&quot;: 30, &quot;A&quot;: &quot;Make in India debt service begins&quot;, &quot;T&quot;: &quot;Direct factory-to-customer sales open&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Total revenue $25.47T&quot;, &quot;pool&quot;: null}, {&quot;y&quot;: 31, &quot;A&quot;: &quot;Debt service&quot;, &quot;T&quot;: &quot;Factory sales and bulk routing&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $26.19T&quot;, &quot;pool&quot;: 26.19}, {&quot;y&quot;: 32, &quot;A&quot;: &quot;Debt service&quot;, &quot;T&quot;: &quot;Factory sales and bulk routing&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $27.01T&quot;, &quot;pool&quot;: 27.01}, {&quot;y&quot;: 33, &quot;A&quot;: &quot;Debt service&quot;, &quot;T&quot;: &quot;Factory sales and bulk routing&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $27.83T&quot;, &quot;pool&quot;: 27.83}, {&quot;y&quot;: 34, &quot;A&quot;: &quot;Debt service&quot;, &quot;T&quot;: &quot;Factory sales and bulk routing&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $28.66T&quot;, &quot;pool&quot;: 28.66}, {&quot;y&quot;: 35, &quot;A&quot;: &quot;Debt service&quot;, &quot;T&quot;: &quot;Factory sales and bulk routing&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $29.48T&quot;, &quot;pool&quot;: 29.48}, {&quot;y&quot;: 36, &quot;A&quot;: &quot;Debt service&quot;, &quot;T&quot;: &quot;Factory sales and bulk routing&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $30.30T&quot;, &quot;pool&quot;: 30.3}, {&quot;y&quot;: 37, &quot;A&quot;: &quot;Both bonds repaid&quot;, &quot;T&quot;: &quot;Factory sales and bulk routing&quot;, &quot;C&quot;: &quot;Recurring controls&quot;, &quot;G&quot;: &quot;Pool income $31.13T; enterprise value $289.50T&quot;, &quot;pool&quot;: 31.13}];
+const PH=[
+ {f:1,t:7,n:&quot;Launch and scale&quot;,d:&quot;Capital is put in, the orchestration is set up, Live TV and retail go live, and the fail-closed gate and KYB/KYC checks run.&quot;},
+ {f:8,t:14,n:&quot;Iron Nexus bond, interest-only&quot;,d:&quot;Iron Nexus is issued at $46.00T. The DSCR covenant tests begin in Year 8. The interest-only period ends in Year 14.&quot;},
+ {f:15,t:22,n:&quot;Principal and interest, Iron Nexus repaid&quot;,d:&quot;Principal and interest begin in Year 15 and Iron Nexus is repaid by Year 22, which gates Make in India.&quot;},
+ {f:23,t:29,n:&quot;Dark-factory build&quot;,d:&quot;The $49.65T and $7.23T bonds are issued in Year 23 and the dark-factory build runs through Year 29.&quot;},
+ {f:30,t:37,n:&quot;Make in India debt service and repayment&quot;,d:&quot;Direct factory sales open in Year 30. Both bonds are repaid by Year 37.&quot;}
+];
+const $=id=&gt;document.getElementById(id);
+const esc=s=&gt;s.replace(/&amp;/g,&quot;&amp;amp;&quot;).replace(/&lt;/g,&quot;&amp;lt;&quot;);
+let year=1,timer=null;
+const phaseOf=y=&gt;PH.find(p=&gt;y&gt;=p.f&amp;&amp;y&lt;=p.t);
+function render(){
+  const r=R.find(x=&gt;x.y===year), p=phaseOf(year);
+  $(&quot;yrLabel&quot;).textContent=&quot;Year &quot;+year;
+  $(&quot;phase&quot;).textContent=p.n; $(&quot;phaseDesc&quot;).textContent=p.d;
+  $(&quot;bA&quot;).textContent=r.A; $(&quot;bT&quot;).textContent=r.T; $(&quot;bC&quot;).textContent=r.C; $(&quot;bG&quot;).textContent=r.G;
+  drawChart();
+  document.querySelectorAll(&quot;#tbody tr&quot;).forEach(tr=&gt;tr.classList.toggle(&quot;cur&quot;,+tr.dataset.y===year));
+}
+function drawChart(){
+  const W=640,H=230,L=44,B=28,T=12,Rt=12;
+  const x=y=&gt;L+(y-1)/36*(W-L-Rt), maxV=35;
+  const yv=v=&gt;H-B-(v/maxV)*(H-B-T);
+  let s=`&lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;${W}&quot; height=&quot;${H}&quot; fill=&quot;none&quot;/&gt;`;
+  [0,10,20,30].forEach(g=&gt;{s+=`&lt;line x1=&quot;${L}&quot; x2=&quot;${W-Rt}&quot; y1=&quot;${yv(g)}&quot; y2=&quot;${yv(g)}&quot; stroke=&quot;var(--line)&quot;/&gt;&lt;text x=&quot;${L-6}&quot; y=&quot;${yv(g)+4}&quot; text-anchor=&quot;end&quot;&gt;${g}&lt;/text&gt;`});
+  [1,8,15,22,23,30,37].forEach(y=&gt;{s+=`&lt;text x=&quot;${x(y)}&quot; y=&quot;${H-8}&quot; text-anchor=&quot;middle&quot;&gt;${y}&lt;/text&gt;`});
+  const pts=R.filter(r=&gt;r.pool!==null);
+  s+=`&lt;polyline fill=&quot;none&quot; stroke=&quot;var(--acc)&quot; stroke-width=&quot;2&quot; points=&quot;${pts.map(r=&gt;x(r.y)+&quot;,&quot;+yv(r.pool)).join(&quot; &quot;)}&quot;/&gt;`;
+  const c=R.find(r=&gt;r.y===year);
+  s+=`&lt;line x1=&quot;${x(year)}&quot; x2=&quot;${x(year)}&quot; y1=&quot;${T}&quot; y2=&quot;${H-B}&quot; stroke=&quot;var(--G)&quot; stroke-dasharray=&quot;3 3&quot;/&gt;`;
+  if(c.pool!==null) s+=`&lt;circle cx=&quot;${x(year)}&quot; cy=&quot;${yv(c.pool)}&quot; r=&quot;5&quot; fill=&quot;var(--acc)&quot;/&gt;&lt;text x=&quot;${x(year)}&quot; y=&quot;${yv(c.pool)-9}&quot; text-anchor=&quot;middle&quot; style=&quot;fill:var(--ink)&quot;&gt;$${c.pool}T&lt;/text&gt;`;
+  $(&quot;chart&quot;).innerHTML=s;
+}
+$(&quot;tbody&quot;).innerHTML=&quot;&lt;tr&gt;&lt;th&gt;Year&lt;/th&gt;&lt;th&gt;A · Capital&lt;/th&gt;&lt;th&gt;T · Trade&lt;/th&gt;&lt;th&gt;C · Controls&lt;/th&gt;&lt;th&gt;G · Growth&lt;/th&gt;&lt;/tr&gt;&quot;+
+  R.map(r=&gt;`&lt;tr data-y=&quot;${r.y}&quot;&gt;&lt;td&gt;${r.y}&lt;/td&gt;&lt;td&gt;${esc(r.A)}&lt;/td&gt;&lt;td&gt;${esc(r.T)}&lt;/td&gt;&lt;td&gt;${esc(r.C)}&lt;/td&gt;&lt;td&gt;${esc(r.G)}&lt;/td&gt;&lt;/tr&gt;`).join(&quot;&quot;);
+$(&quot;tbl&quot;).onclick=()=&gt;{const on=$(&quot;tblWrap&quot;).style.display===&quot;none&quot;;$(&quot;tblWrap&quot;).style.display=on?&quot;block&quot;:&quot;none&quot;;$(&quot;tbl&quot;).setAttribute(&quot;aria-pressed&quot;,String(on));$(&quot;tbl&quot;).textContent=on?&quot;Hide full map&quot;:&quot;Show all 37 years&quot;;};
+$(&quot;yr&quot;).oninput=e=&gt;{year=+e.target.value;render()};
+$(&quot;play&quot;).onclick=()=&gt;{const on=!timer;$(&quot;play&quot;).textContent=on?&quot;Pause&quot;:&quot;Play&quot;;$(&quot;play&quot;).setAttribute(&quot;aria-pressed&quot;,String(on));clearInterval(timer);if(on)timer=setInterval(()=&gt;{year=year&gt;=37?1:year+1;$(&quot;yr&quot;).value=year;render()},900);else timer=null;};
+render();
+&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+" hidden loading="lazy"></iframe>
+<iframe class="pane" id="pane2" title="Overview" srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1, viewport-fit=cover&quot;&gt;
+&lt;title&gt;Delper Group: Overview Simulation, Years 0 to 37&lt;/title&gt;
+&lt;style&gt;
+:root{--bg:#f6f7f9;--card:#fff;--ink:#111827;--mut:#5b6372;--line:#d9dee7;--acc:#1f4e79;--chip:#e8eef6;--pool:#1f4e79;--after:#16a34a;--debt:#b42318;--warn:#b45309}
+@media (prefers-color-scheme: dark){:root:not([data-theme=&quot;light&quot;]){--bg:#0f1420;--card:#171e2e;--ink:#e6eaf2;--mut:#9aa4b5;--line:#2a3447;--acc:#8ab4e0;--chip:#22304a;--pool:#8ab4e0;--after:#4ade80;--debt:#f87171;--warn:#fbbf24}}
+:root[data-theme=&quot;dark&quot;]{--bg:#0f1420;--card:#171e2e;--ink:#e6eaf2;--mut:#9aa4b5;--line:#2a3447;--acc:#8ab4e0;--chip:#22304a;--pool:#8ab4e0;--after:#4ade80;--debt:#f87171;--warn:#fbbf24}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:16px}
+h1{font-size:21px;margin:6px 0 4px}
+h3{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:0 0 8px}
+.sub{color:var(--mut);margin:0 0 12px;font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font:inherit;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:8px;padding:6px 11px;cursor:pointer}
+button[aria-pressed=&quot;true&quot;]{background:var(--acc);color:#fff;border-color:var(--acc)}
+input[type=range]{flex:1;min-width:180px;accent-color:var(--acc)}
+.yr{font-size:24px;font-weight:700;color:var(--acc);min-width:110px}
+.phase{font-size:17px;font-weight:700;margin:0 0 4px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+@media(max-width:720px){.kpis{grid-template-columns:1fr 1fr}}
+.kpis div{border:1px solid var(--line);border-radius:8px;padding:8px}
+.kpis span{display:block;font-size:12px;color:var(--mut)}
+.kpis strong{font-size:17px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+.bar{display:grid;grid-template-columns:1fr 70px;gap:6px;align-items:center;font-size:13px;margin:5px 0}
+.bar i{display:block;height:10px;border-radius:4px;background:var(--acc)}
+svg text{fill:var(--mut);font-size:11px}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th,td{border-bottom:1px solid var(--line);padding:4px 6px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+tr.cur td{background:var(--chip)}
+.tblwrap{max-height:340px;overflow:auto;display:none}
+.note{font-size:13px;color:var(--mut);margin-top:8px}
+.foot{color:var(--mut);font-size:12px;margin-top:8px}
+&lt;/style&gt;&lt;/head&gt;
+&lt;body&gt;&lt;div class=&quot;wrap&quot;&gt;
+&lt;h1&gt;Delper Group: overview simulation, Years 0 to 37&lt;/h1&gt;
+&lt;p class=&quot;sub&quot;&gt;Headline figures from the executive summary: pool income and cash (Section 9), the debt schedule with DSCR (Section 8), and enterprise and equity value (Section 9B). All $T unless marked. Illustrative, not a forecast.&lt;/p&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+ &lt;div class=&quot;row&quot;&gt;
+  &lt;button id=&quot;play&quot;&gt;Play&lt;/button&gt;
+  &lt;input id=&quot;yr&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;37&quot; value=&quot;0&quot; aria-label=&quot;Year&quot;&gt;
+  &lt;div class=&quot;yr&quot; id=&quot;yrLabel&quot;&gt;Year 0&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class=&quot;phase&quot; id=&quot;phase&quot; style=&quot;margin-top:10px&quot;&gt;&lt;/div&gt;
+ &lt;div class=&quot;foot&quot; id=&quot;phaseDesc&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+ &lt;h3&gt;Headline figures for this year&lt;/h3&gt;
+ &lt;div class=&quot;kpis&quot; id=&quot;kpis&quot;&gt;&lt;/div&gt;
+ &lt;div class=&quot;note&quot; id=&quot;kpiNote&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;grid&quot;&gt;
+ &lt;div class=&quot;card&quot;&gt;
+  &lt;h3&gt;Pool income and cash ($T)&lt;/h3&gt;
+  &lt;svg id=&quot;chart&quot; viewBox=&quot;0 0 520 240&quot; width=&quot;100%&quot; role=&quot;img&quot; aria-label=&quot;Pool income, after-tax cash and debt by year&quot;&gt;&lt;/svg&gt;
+  &lt;div class=&quot;foot&quot;&gt;&lt;span style=&quot;color:var(--pool)&quot;&gt;&amp;#9632;&lt;/span&gt; pre-tax pool income &amp;nbsp; &lt;span style=&quot;color:var(--after)&quot;&gt;&amp;#9632;&lt;/span&gt; after-tax pool cash &amp;nbsp; &lt;span style=&quot;color:var(--debt)&quot;&gt;&amp;#9632;&lt;/span&gt; total debt balance (Years 8 to 37)&lt;/div&gt;
+ &lt;/div&gt;
+ &lt;div class=&quot;card&quot;&gt;
+  &lt;h3&gt;What makes up pool income, this year ($T)&lt;/h3&gt;
+  &lt;div id=&quot;bars&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;note&quot; id=&quot;barNote&quot;&gt;&lt;/div&gt;
+ &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+ &lt;div class=&quot;row&quot; style=&quot;justify-content:space-between&quot;&gt;&lt;h3 style=&quot;margin:0&quot;&gt;Full table, Years 0 to 37&lt;/h3&gt;&lt;button id=&quot;tbl&quot; aria-pressed=&quot;false&quot;&gt;Show table&lt;/button&gt;&lt;/div&gt;
+ &lt;div class=&quot;tblwrap&quot; id=&quot;tblWrap&quot;&gt;&lt;table id=&quot;tbody&quot;&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;p class=&quot;foot&quot;&gt;Sources: Consolidated Cash Allocation Ledger (Section 9), Debt Retirement Schedule (Section 8), Enterprise and Equity Value by Year (Section 9B, converted from $B to $T), Financial Statements (Section 9A). Enterprise and equity value and the financial statements are only given for some years, so other years show a dash.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+const D={&quot;years&quot;: {&quot;0&quot;: {&quot;rev&quot;: 0.0, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 0.0, &quot;co&quot;: 0.0, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 0.0, &quot;pool&quot;: 20.12, &quot;after&quot;: 16.7, &quot;ev&quot;: 189016.0, &quot;nd&quot;: -16700.0, &quot;eq&quot;: 205715.0}, &quot;1&quot;: {&quot;rev&quot;: 0.03, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 0.0, &quot;co&quot;: 0.0, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 0.0, &quot;pool&quot;: 20.15, &quot;after&quot;: 16.72, &quot;ev&quot;: 194978.0, &quot;nd&quot;: -33419.0, &quot;eq&quot;: 228397.0}, &quot;2&quot;: {&quot;rev&quot;: 0.86, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 1.57, &quot;co&quot;: 0.02, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 0.0, &quot;pool&quot;: 22.57, &quot;after&quot;: 18.73, &quot;ev&quot;: 199713.0, &quot;nd&quot;: -52081.0, &quot;eq&quot;: 251794.0}, &quot;3&quot;: {&quot;rev&quot;: 1.41, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 2.71, &quot;co&quot;: 0.04, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 0.0, &quot;pool&quot;: 24.28, &quot;after&quot;: 20.15}, &quot;4&quot;: {&quot;rev&quot;: 1.96, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 3.84, &quot;co&quot;: 0.06, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 0.0, &quot;pool&quot;: 25.98, &quot;after&quot;: 21.56}, &quot;5&quot;: {&quot;rev&quot;: 2.51, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 4.98, &quot;co&quot;: 0.07, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 0.0, &quot;pool&quot;: 27.68, &quot;after&quot;: 22.97, &quot;ev&quot;: 208719.0, &quot;nd&quot;: -116282.0, &quot;eq&quot;: 325000.0}, &quot;6&quot;: {&quot;rev&quot;: 3.06, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 6.12, &quot;co&quot;: 0.09, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 0.0, &quot;pool&quot;: 29.39, &quot;after&quot;: 24.39}, &quot;7&quot;: {&quot;rev&quot;: 3.67, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 0.0, &quot;pool&quot;: 31.15, &quot;after&quot;: 25.85}, &quot;8&quot;: {&quot;rev&quot;: 3.73, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 0.01, &quot;pool&quot;: 31.22, &quot;after&quot;: 25.91, &quot;ironBal&quot;: 46.0, &quot;miiBal&quot;: null, &quot;debt&quot;: 46.0, &quot;svc&quot;: 1.38, &quot;surplus&quot;: 24.53, &quot;dscr&quot;: 18.78, &quot;ev&quot;: 215072.0, &quot;nd&quot;: -183857.0, &quot;eq&quot;: 398929.0}, &quot;9&quot;: {&quot;rev&quot;: 3.79, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 0.23, &quot;pool&quot;: 31.5, &quot;after&quot;: 26.14, &quot;ironBal&quot;: 46.0, &quot;miiBal&quot;: null, &quot;debt&quot;: 46.0, &quot;svc&quot;: 1.38, &quot;surplus&quot;: 24.76, &quot;dscr&quot;: 18.94}, &quot;10&quot;: {&quot;rev&quot;: 3.85, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 0.45, &quot;pool&quot;: 31.78, &quot;after&quot;: 26.38, &quot;ironBal&quot;: 46.0, &quot;miiBal&quot;: null, &quot;debt&quot;: 46.0, &quot;svc&quot;: 1.38, &quot;surplus&quot;: 25.0, &quot;dscr&quot;: 19.12, &quot;ev&quot;: 228121.0, &quot;nd&quot;: -220420.0, &quot;eq&quot;: 448540.0}, &quot;11&quot;: {&quot;rev&quot;: 3.85, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 0.67, &quot;pool&quot;: 32.0, &quot;after&quot;: 26.56, &quot;ironBal&quot;: 46.0, &quot;miiBal&quot;: null, &quot;debt&quot;: 46.0, &quot;svc&quot;: 1.38, &quot;surplus&quot;: 25.18, &quot;dscr&quot;: 19.25}, &quot;12&quot;: {&quot;rev&quot;: 3.85, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 0.89, &quot;pool&quot;: 32.22, &quot;after&quot;: 26.74, &quot;ironBal&quot;: 46.0, &quot;miiBal&quot;: null, &quot;debt&quot;: 46.0, &quot;svc&quot;: 1.38, &quot;surplus&quot;: 25.36, &quot;dscr&quot;: 19.38}, &quot;13&quot;: {&quot;rev&quot;: 3.85, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 1.11, &quot;pool&quot;: 32.44, &quot;after&quot;: 26.93, &quot;ironBal&quot;: 46.0, &quot;miiBal&quot;: null, &quot;debt&quot;: 46.0, &quot;svc&quot;: 1.38, &quot;surplus&quot;: 25.54, &quot;dscr&quot;: 19.51}, &quot;14&quot;: {&quot;rev&quot;: 3.85, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 1.32, &quot;pool&quot;: 32.65, &quot;after&quot;: 27.1, &quot;ironBal&quot;: 46.0, &quot;miiBal&quot;: null, &quot;debt&quot;: 46.0, &quot;svc&quot;: 1.38, &quot;surplus&quot;: 25.72, &quot;dscr&quot;: 19.64}, &quot;15&quot;: {&quot;rev&quot;: 7.56, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 1.54, &quot;pool&quot;: 36.58, &quot;after&quot;: 30.36, &quot;ironBal&quot;: 40.83, &quot;miiBal&quot;: null, &quot;debt&quot;: 40.83, &quot;svc&quot;: 6.55, &quot;surplus&quot;: 23.81, &quot;dscr&quot;: 4.64, &quot;ev&quot;: 263074.0, &quot;nd&quot;: -325118.0, &quot;eq&quot;: 588192.0}, &quot;16&quot;: {&quot;rev&quot;: 7.56, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 1.54, &quot;pool&quot;: 36.58, &quot;after&quot;: 30.36, &quot;ironBal&quot;: 35.5, &quot;miiBal&quot;: null, &quot;debt&quot;: 35.5, &quot;svc&quot;: 6.55, &quot;surplus&quot;: 23.81, &quot;dscr&quot;: 4.64}, &quot;17&quot;: {&quot;rev&quot;: 7.56, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 1.54, &quot;pool&quot;: 36.58, &quot;after&quot;: 30.36, &quot;ironBal&quot;: 30.01, &quot;miiBal&quot;: null, &quot;debt&quot;: 30.01, &quot;svc&quot;: 6.55, &quot;surplus&quot;: 23.81, &quot;dscr&quot;: 4.64}, &quot;18&quot;: {&quot;rev&quot;: 7.56, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 1.54, &quot;pool&quot;: 36.58, &quot;after&quot;: 30.36, &quot;ironBal&quot;: 24.36, &quot;miiBal&quot;: null, &quot;debt&quot;: 24.36, &quot;svc&quot;: 6.55, &quot;surplus&quot;: 23.81, &quot;dscr&quot;: 4.64}, &quot;19&quot;: {&quot;rev&quot;: 7.56, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 1.54, &quot;pool&quot;: 36.58, &quot;after&quot;: 30.36, &quot;ironBal&quot;: 18.54, &quot;miiBal&quot;: null, &quot;debt&quot;: 18.54, &quot;svc&quot;: 6.55, &quot;surplus&quot;: 23.81, &quot;dscr&quot;: 4.64}, &quot;20&quot;: {&quot;rev&quot;: 7.56, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 1.54, &quot;pool&quot;: 36.58, &quot;after&quot;: 30.36, &quot;ironBal&quot;: 12.54, &quot;miiBal&quot;: null, &quot;debt&quot;: 12.54, &quot;svc&quot;: 6.55, &quot;surplus&quot;: 23.81, &quot;dscr&quot;: 4.64}, &quot;21&quot;: {&quot;rev&quot;: 7.56, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 1.54, &quot;pool&quot;: 36.58, &quot;after&quot;: 30.36, &quot;ironBal&quot;: 6.36, &quot;miiBal&quot;: null, &quot;debt&quot;: 6.36, &quot;svc&quot;: 6.55, &quot;surplus&quot;: 23.81, &quot;dscr&quot;: 4.64}, &quot;22&quot;: {&quot;rev&quot;: 7.56, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 1.54, &quot;pool&quot;: 36.58, &quot;after&quot;: 30.36, &quot;ironBal&quot;: 0.0, &quot;miiBal&quot;: null, &quot;debt&quot;: 0.0, &quot;svc&quot;: 6.55, &quot;surplus&quot;: 23.81, &quot;dscr&quot;: 4.64, &quot;ev&quot;: 277562.0, &quot;nd&quot;: -530912.0, &quot;eq&quot;: 808474.0}, &quot;23&quot;: {&quot;rev&quot;: 7.56, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 1.54, &quot;pool&quot;: 36.58, &quot;after&quot;: 30.36, &quot;ironBal&quot;: null, &quot;miiBal&quot;: 56.88, &quot;debt&quot;: 56.88, &quot;svc&quot;: 1.71, &quot;surplus&quot;: 28.65, &quot;dscr&quot;: 17.75, &quot;ev&quot;: 295146.0, &quot;nd&quot;: -552196.0, &quot;eq&quot;: 847343.0}, &quot;24&quot;: {&quot;rev&quot;: 7.56, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 1.79, &quot;pool&quot;: 36.83, &quot;after&quot;: 30.57, &quot;ironBal&quot;: null, &quot;miiBal&quot;: 56.88, &quot;debt&quot;: 56.88, &quot;svc&quot;: 1.71, &quot;surplus&quot;: 28.86, &quot;dscr&quot;: 17.88}, &quot;25&quot;: {&quot;rev&quot;: 7.56, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 2.03, &quot;pool&quot;: 37.07, &quot;after&quot;: 30.77, &quot;ironBal&quot;: null, &quot;miiBal&quot;: 56.88, &quot;debt&quot;: 56.88, &quot;svc&quot;: 1.71, &quot;surplus&quot;: 29.06, &quot;dscr&quot;: 17.99}, &quot;26&quot;: {&quot;rev&quot;: 7.56, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 2.27, &quot;pool&quot;: 37.31, &quot;after&quot;: 30.97, &quot;ironBal&quot;: null, &quot;miiBal&quot;: 56.88, &quot;debt&quot;: 56.88, &quot;svc&quot;: 1.71, &quot;surplus&quot;: 29.26, &quot;dscr&quot;: 18.11}, &quot;27&quot;: {&quot;rev&quot;: 7.56, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 2.52, &quot;pool&quot;: 37.56, &quot;after&quot;: 31.17, &quot;ironBal&quot;: null, &quot;miiBal&quot;: 56.88, &quot;debt&quot;: 56.88, &quot;svc&quot;: 1.71, &quot;surplus&quot;: 29.46, &quot;dscr&quot;: 18.23}, &quot;28&quot;: {&quot;rev&quot;: 7.56, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 2.76, &quot;pool&quot;: 37.8, &quot;after&quot;: 31.37, &quot;ironBal&quot;: null, &quot;miiBal&quot;: 56.88, &quot;debt&quot;: 56.88, &quot;svc&quot;: 1.71, &quot;surplus&quot;: 29.66, &quot;dscr&quot;: 18.35}, &quot;29&quot;: {&quot;rev&quot;: 8.16, &quot;loan&quot;: 0.0, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 3.0, &quot;pool&quot;: 38.64, &quot;after&quot;: 32.07, &quot;ironBal&quot;: null, &quot;miiBal&quot;: 56.88, &quot;debt&quot;: 56.88, &quot;svc&quot;: 1.71, &quot;surplus&quot;: 30.36, &quot;dscr&quot;: 18.75}, &quot;30&quot;: {&quot;rev&quot;: 14.04, &quot;loan&quot;: 0.82, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.1, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 3.25, &quot;pool&quot;: 45.59, &quot;after&quot;: 37.84, &quot;ironBal&quot;: null, &quot;miiBal&quot;: 50.48, &quot;debt&quot;: 50.48, &quot;svc&quot;: 8.1, &quot;surplus&quot;: 29.74, &quot;dscr&quot;: 4.67, &quot;ev&quot;: 398819.0, &quot;nd&quot;: -721304.0, &quot;eq&quot;: 1120122.0}, &quot;31&quot;: {&quot;rev&quot;: 14.04, &quot;loan&quot;: 1.65, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.0, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 3.24, &quot;pool&quot;: 46.31, &quot;after&quot;: 38.44, &quot;ironBal&quot;: null, &quot;miiBal&quot;: 43.9, &quot;debt&quot;: 43.9, &quot;svc&quot;: 8.1, &quot;surplus&quot;: 30.34, &quot;dscr&quot;: 4.75}, &quot;32&quot;: {&quot;rev&quot;: 14.04, &quot;loan&quot;: 2.47, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.0, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 3.24, &quot;pool&quot;: 47.13, &quot;after&quot;: 39.12, &quot;ironBal&quot;: null, &quot;miiBal&quot;: 37.11, &quot;debt&quot;: 37.11, &quot;svc&quot;: 8.1, &quot;surplus&quot;: 31.02, &quot;dscr&quot;: 4.83}, &quot;33&quot;: {&quot;rev&quot;: 14.04, &quot;loan&quot;: 3.29, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.0, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 3.24, &quot;pool&quot;: 47.95, &quot;after&quot;: 39.8, &quot;ironBal&quot;: null, &quot;miiBal&quot;: 30.12, &quot;debt&quot;: 30.12, &quot;svc&quot;: 8.1, &quot;surplus&quot;: 31.7, &quot;dscr&quot;: 4.91}, &quot;34&quot;: {&quot;rev&quot;: 14.04, &quot;loan&quot;: 4.12, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.0, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 3.24, &quot;pool&quot;: 48.78, &quot;after&quot;: 40.49, &quot;ironBal&quot;: null, &quot;miiBal&quot;: 22.92, &quot;debt&quot;: 22.92, &quot;svc&quot;: 8.1, &quot;surplus&quot;: 32.39, &quot;dscr&quot;: 5.0}, &quot;35&quot;: {&quot;rev&quot;: 14.04, &quot;loan&quot;: 4.94, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.0, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 3.24, &quot;pool&quot;: 49.6, &quot;after&quot;: 41.17, &quot;ironBal&quot;: null, &quot;miiBal&quot;: 15.5, &quot;debt&quot;: 15.5, &quot;svc&quot;: 8.1, &quot;surplus&quot;: 33.07, &quot;dscr&quot;: 5.08}, &quot;36&quot;: {&quot;rev&quot;: 14.04, &quot;loan&quot;: 5.76, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.0, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 3.24, &quot;pool&quot;: 50.42, &quot;after&quot;: 41.85, &quot;ironBal&quot;: null, &quot;miiBal&quot;: 7.87, &quot;debt&quot;: 7.87, &quot;svc&quot;: 8.1, &quot;surplus&quot;: 33.75, &quot;dscr&quot;: 5.17}, &quot;37&quot;: {&quot;rev&quot;: 14.04, &quot;loan&quot;: 6.59, &quot;bulk&quot;: 7.26, &quot;co&quot;: 0.0, &quot;dpr&quot;: 20.12, &quot;dep&quot;: 3.24, &quot;pool&quot;: 51.25, &quot;after&quot;: 42.54, &quot;ironBal&quot;: null, &quot;miiBal&quot;: 0.0, &quot;debt&quot;: 0.0, &quot;svc&quot;: 8.1, &quot;surplus&quot;: 34.44, &quot;dscr&quot;: 5.25, &quot;ev&quot;: 480617.0, &quot;nd&quot;: -995504.0, &quot;eq&quot;: 1476120.0}}, &quot;fin&quot;: {&quot;0&quot;: {&quot;Total revenue&quot;: 20120.0, &quot;Operating costs&quot;: 0.0, &quot;EBITDA&quot;: 20120.0, &quot;Depreciation&quot;: 0.0, &quot;EBIT&quot;: 20120.0, &quot;Bond interest&quot;: 0.0, &quot;Ahana finance cost&quot;: 0.0, &quot;Profit before tax&quot;: 20120.0, &quot;Tax (17%)&quot;: 3420.4, &quot;Net income&quot;: 16699.6}, &quot;1&quot;: {&quot;Total revenue&quot;: 20149.01, &quot;Operating costs&quot;: 2.9, &quot;EBITDA&quot;: 20146.11, &quot;Depreciation&quot;: 0.0, &quot;EBIT&quot;: 20146.11, &quot;Bond interest&quot;: 0.0, &quot;Ahana finance cost&quot;: 0.0009, &quot;Profit before tax&quot;: 20146.11, &quot;Tax (17%)&quot;: 3424.84, &quot;Net income&quot;: 16721.27}, &quot;8&quot;: {&quot;Total revenue&quot;: 31216.38, &quot;Operating costs&quot;: 373.04, &quot;EBITDA&quot;: 30843.34, &quot;Depreciation&quot;: 0.35, &quot;EBIT&quot;: 30842.99, &quot;Bond interest&quot;: 1380.0, &quot;Ahana finance cost&quot;: 0.0, &quot;Profit before tax&quot;: 29462.99, &quot;Tax (17%)&quot;: 5008.71, &quot;Net income&quot;: 24454.29}, &quot;15&quot;: {&quot;Total revenue&quot;: 36583.61, &quot;Operating costs&quot;: 756.43, &quot;EBITDA&quot;: 35827.18, &quot;Depreciation&quot;: 1533.68, &quot;EBIT&quot;: 34293.5, &quot;Bond interest&quot;: 1380.0, &quot;Ahana finance cost&quot;: 0.0, &quot;Profit before tax&quot;: 32913.5, &quot;Tax (17%)&quot;: 5595.29, &quot;Net income&quot;: 27318.2}, &quot;22&quot;: {&quot;Total revenue&quot;: 36583.61, &quot;Operating costs&quot;: 756.43, &quot;EBITDA&quot;: 35827.18, &quot;Depreciation&quot;: 1533.68, &quot;EBIT&quot;: 34293.5, &quot;Bond interest&quot;: 190.86, &quot;Ahana finance cost&quot;: 0.0, &quot;Profit before tax&quot;: 34102.63, &quot;Tax (17%)&quot;: 5797.45, &quot;Net income&quot;: 28305.18}, &quot;23&quot;: {&quot;Total revenue&quot;: 36583.61, &quot;Operating costs&quot;: 756.43, &quot;EBITDA&quot;: 35827.18, &quot;Depreciation&quot;: 1533.68, &quot;EBIT&quot;: 34293.5, &quot;Bond interest&quot;: 1706.4, &quot;Ahana finance cost&quot;: 0.0, &quot;Profit before tax&quot;: 32587.1, &quot;Tax (17%)&quot;: 5539.81, &quot;Net income&quot;: 27047.29}, &quot;30&quot;: {&quot;Total revenue&quot;: 45589.47, &quot;Operating costs&quot;: 1404.43, &quot;EBITDA&quot;: 44185.05, &quot;Depreciation&quot;: 3477.35, &quot;EBIT&quot;: 40707.7, &quot;Bond interest&quot;: 1706.4, &quot;Ahana finance cost&quot;: 0.0, &quot;Profit before tax&quot;: 39001.3, &quot;Tax (17%)&quot;: 6630.22, &quot;Net income&quot;: 32371.07}, &quot;37&quot;: {&quot;Total revenue&quot;: 51247.16, &quot;Operating costs&quot;: 1404.43, &quot;EBITDA&quot;: 49842.73, &quot;Depreciation&quot;: 3477.35, &quot;EBIT&quot;: 46365.38, &quot;Bond interest&quot;: 236.01, &quot;Ahana finance cost&quot;: 0.0, &quot;Profit before tax&quot;: 46129.38, &quot;Tax (17%)&quot;: 7841.99, &quot;Net income&quot;: 38287.38}}};
+const Y=D.years, F=D.fin;
+const PH=[
+ {f:0,t:0,n:&quot;Incorporation&quot;,d:&quot;Capital is raised and the DPR token interest and buy/sell tax (about $20.12T) applies from Year 0.&quot;},
+ {f:1,t:7,n:&quot;Launch and scale&quot;,d:&quot;Operating revenue starts and grows; pool income builds from $0.03T in Year 1.&quot;},
+ {f:8,t:14,n:&quot;Iron Nexus, interest-only&quot;,d:&quot;The $46.00T Iron Nexus bond is outstanding. DSCR is measured from Year 8.&quot;},
+ {f:15,t:22,n:&quot;Principal and interest, Iron Nexus repaid&quot;,d:&quot;Principal and interest run from Year 15 and Iron Nexus is repaid by Year 22.&quot;},
+ {f:23,t:29,n:&quot;Make in India bonds and build-out&quot;,d:&quot;The Make in India bonds are issued in Year 23 and the factory build runs through Year 29.&quot;},
+ {f:30,t:37,n:&quot;Make in India debt service, both bonds repaid&quot;,d:&quot;Make in India debt service runs from Year 30 and both bonds are repaid by Year 37.&quot;}
+];
+const $=id=&gt;document.getElementById(id);
+const fmt=(v,d=2)=&gt;v===null||v===undefined?&quot;–&quot;:(Math.abs(v)&gt;=1000?v.toLocaleString(&quot;en-US&quot;,{maximumFractionDigits:0}):v.toFixed(d));
+const evT=y=&gt;{const v=Y[y]&amp;&amp;Y[y].ev; return v==null?null:v/1000};
+const eqT=y=&gt;{const v=Y[y]&amp;&amp;Y[y].eq; return v==null?null:v/1000};
+let year=0,timer=null;
+const phaseOf=y=&gt;PH.find(p=&gt;y&gt;=p.f&amp;&amp;y&lt;=p.t);
+function render(){
+  const y=year, r=Y[y]||{}, p=phaseOf(y);
+  $(&quot;yrLabel&quot;).textContent=&quot;Year &quot;+y; $(&quot;phase&quot;).textContent=p.n; $(&quot;phaseDesc&quot;).textContent=p.d;
+  const ev=evT(y), eq=eqT(y), fy=F[y];
+  $(&quot;kpis&quot;).innerHTML=[
+    [&quot;Pool income, pre-tax&quot;,r.pool==null?&quot;–&quot;:&quot;$&quot;+fmt(r.pool)+&quot;T&quot;],
+    [&quot;After-tax pool cash&quot;,r.after==null?&quot;–&quot;:&quot;$&quot;+fmt(r.after)+&quot;T&quot;],
+    [&quot;Total debt balance&quot;,r.debt==null?&quot;–&quot;:&quot;$&quot;+fmt(r.debt)+&quot;T&quot;],
+    [&quot;DSCR&quot;,r.dscr==null?&quot;–&quot;:r.dscr.toFixed(2)+&quot;x&quot;],
+    [&quot;Enterprise value&quot;,ev==null?&quot;not stated&quot;:&quot;$&quot;+fmt(ev)+&quot;T&quot;],
+    [&quot;Equity value&quot;,eq==null?&quot;not stated&quot;:&quot;$&quot;+fmt(eq)+&quot;T&quot;],
+    [&quot;Total revenue (9A)&quot;,fy&amp;&amp;fy[&quot;Total revenue&quot;]!=null?&quot;$&quot;+fmt(fy[&quot;Total revenue&quot;]/1000)+&quot;T&quot;:&quot;not stated&quot;],
+    [&quot;Net income (9A)&quot;,fy&amp;&amp;fy[&quot;Net income&quot;]!=null?&quot;$&quot;+fmt(fy[&quot;Net income&quot;]/1000)+&quot;T&quot;:&quot;not stated&quot;]
+  ].map(a=&gt;`&lt;div&gt;&lt;span&gt;${a[0]}&lt;/span&gt;&lt;strong&gt;${a[1]}&lt;/strong&gt;&lt;/div&gt;`).join(&quot;&quot;);
+  $(&quot;kpiNote&quot;).textContent = (r.svc!=null?`Debt service this year: $${fmt(r.svc)}T. `:&quot;&quot;)+(y&lt;8?&quot;No debt balance before Year 8. &quot;:&quot;&quot;)+(ev==null&amp;&amp;y&gt;=0?&quot;Enterprise value is given only for some years in Section 9B.&quot;:&quot;&quot;);
+  // breakdown bars
+  const parts=[[&quot;Operating revenue&quot;,r.rev],[&quot;Consumer loan interest&quot;,r.loan],[&quot;Bulk distributor margin&quot;,r.bulk],[&quot;Co-brand interest&quot;,r.co],[&quot;DPR interest and buy/sell tax&quot;,r.dpr],[&quot;Depreciation in prices&quot;,r.dep]];
+  const mx=Math.max(1,...parts.map(x=&gt;Math.abs(x[1]||0)));
+  $(&quot;bars&quot;).innerHTML=parts.map(x=&gt;`&lt;div class=&quot;bar&quot;&gt;&lt;span&gt;${x[0]}&lt;/span&gt;&lt;span&gt;${x[1]==null?&quot;–&quot;:&quot;$&quot;+fmt(x[1])+&quot;T&quot;}&lt;/span&gt;&lt;/div&gt;&lt;i style=&quot;display:block;height:8px;border-radius:4px;background:var(--acc);width:${Math.max(0,(x[1]||0)/mx*100)}%;margin:-2px 0 6px&quot;&gt;&lt;/i&gt;`).join(&quot;&quot;);
+  $(&quot;barNote&quot;).textContent=&quot;Pool income pre-tax in this year: $&quot;+fmt(r.pool)+&quot;T. Bars are scaled to the largest component this year.&quot;;
+  drawChart();
+  document.querySelectorAll(&quot;#tbody tr[data-y]&quot;).forEach(tr=&gt;tr.classList.toggle(&quot;cur&quot;,+tr.dataset.y===y));
+}
+function drawChart(){
+  const W=520,H=240,L=40,B=26,Tp=10,Rt=10, x=v=&gt;L+v/37*(W-L-Rt), mx=60, yv=v=&gt;H-B-(v/mx)*(H-B-Tp);
+  let s=&quot;&quot;;
+  [0,15,30,45,60].forEach(g=&gt;{s+=`&lt;line x1=&quot;${L}&quot; x2=&quot;${W-Rt}&quot; y1=&quot;${yv(g)}&quot; y2=&quot;${yv(g)}&quot; stroke=&quot;var(--line)&quot;/&gt;&lt;text x=&quot;${L-5}&quot; y=&quot;${yv(g)+4}&quot; text-anchor=&quot;end&quot;&gt;${g}&lt;/text&gt;`});
+  [0,8,15,22,23,30,37].forEach(v=&gt;{s+=`&lt;text x=&quot;${x(v)}&quot; y=&quot;${H-8}&quot; text-anchor=&quot;middle&quot;&gt;${v}&lt;/text&gt;`});
+  const line=(key,col,filter)=&gt;{const pts=Object.keys(Y).map(Number).filter(v=&gt;Y[v][key]!=null&amp;&amp;(!filter||filter(v)));
+    return `&lt;polyline fill=&quot;none&quot; stroke=&quot;${col}&quot; stroke-width=&quot;2&quot; points=&quot;${pts.map(v=&gt;x(v)+&quot;,&quot;+yv(Y[v][key])).join(&quot; &quot;)}&quot;/&gt;`;};
+  s+=line(&quot;pool&quot;,&quot;var(--pool)&quot;)+line(&quot;after&quot;,&quot;var(--after)&quot;)+line(&quot;debt&quot;,&quot;var(--debt)&quot;,v=&gt;v&gt;=8);
+  s+=`&lt;line x1=&quot;${x(year)}&quot; x2=&quot;${x(year)}&quot; y1=&quot;${Tp}&quot; y2=&quot;${H-B}&quot; stroke=&quot;var(--warn)&quot; stroke-dasharray=&quot;3 3&quot;/&gt;`;
+  $(&quot;chart&quot;).innerHTML=s;
+}
+$(&quot;tbody&quot;).innerHTML=&quot;&lt;tr&gt;&lt;th&gt;Year&lt;/th&gt;&lt;th&gt;Pool, pre-tax&lt;/th&gt;&lt;th&gt;After-tax cash&lt;/th&gt;&lt;th&gt;Debt balance&lt;/th&gt;&lt;th&gt;Debt service&lt;/th&gt;&lt;th&gt;DSCR&lt;/th&gt;&lt;/tr&gt;&quot;+
+ Object.keys(Y).map(Number).map(v=&gt;{const r=Y[v];const f=x=&gt;x==null?&quot;–&quot;:fmt(x);
+  return `&lt;tr data-y=&quot;${v}&quot;&gt;&lt;td&gt;${v}&lt;/td&gt;&lt;td&gt;${f(r.pool)}&lt;/td&gt;&lt;td&gt;${f(r.after)}&lt;/td&gt;&lt;td&gt;${f(r.debt)}&lt;/td&gt;&lt;td&gt;${f(r.svc)}&lt;/td&gt;&lt;td&gt;${r.dscr==null?&quot;–&quot;:r.dscr.toFixed(2)+&quot;x&quot;}&lt;/td&gt;&lt;/tr&gt;`}).join(&quot;&quot;);
+$(&quot;tbl&quot;).onclick=()=&gt;{const on=$(&quot;tblWrap&quot;).style.display!==&quot;block&quot;;$(&quot;tblWrap&quot;).style.display=on?&quot;block&quot;:&quot;none&quot;;$(&quot;tbl&quot;).setAttribute(&quot;aria-pressed&quot;,String(on));$(&quot;tbl&quot;).textContent=on?&quot;Hide table&quot;:&quot;Show table&quot;;};
+$(&quot;yr&quot;).oninput=e=&gt;{year=+e.target.value;render()};
+$(&quot;play&quot;).onclick=()=&gt;{const on=!timer;$(&quot;play&quot;).textContent=on?&quot;Pause&quot;:&quot;Play&quot;;$(&quot;play&quot;).setAttribute(&quot;aria-pressed&quot;,String(on));clearInterval(timer);timer=on?setInterval(()=&gt;{year=year&gt;=37?0:year+1;$(&quot;yr&quot;).value=year;render()},900):null;};
+render();
+&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+" hidden loading="lazy"></iframe>
+<iframe class="pane" id="pane3" title="AI Agent Orchestration" srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1, viewport-fit=cover&quot;&gt;
+&lt;title&gt;Delper Group: AI Agent Orchestration, Year 0 to 40&lt;/title&gt;
+&lt;meta name=&quot;claude:search&quot; content=&quot;Interactive year 0 to 40 simulation of how Delper Group AI agents orchestrate its business process: onboarding, settlement, debt service, the fail-closed execution gate and human control points. Illustrative, based on the executive summary.&quot;&gt;
+&lt;style&gt;
+:root{--bg:#f6f7f9;--card:#ffffff;--ink:#111827;--mut:#5b6372;--line:#d9dee7;--acc:#1f4e79;--ok:#1b7a43;--warn:#b45309;--bad:#b42318;--chip:#e8eef6;color-scheme:light}
+@media (prefers-color-scheme: dark){:root:not([data-theme=&quot;light&quot;]){--bg:#0f1420;--card:#171e2e;--ink:#e6eaf2;--mut:#9aa4b5;--line:#2a3447;--acc:#8ab4e0;--ok:#4ade80;--warn:#fbbf24;--bad:#f87171;--chip:#22304a;color-scheme:dark}}
+:root[data-theme=&quot;dark&quot;]{--bg:#0f1420;--card:#171e2e;--ink:#e6eaf2;--mut:#9aa4b5;--line:#2a3447;--acc:#8ab4e0;--ok:#4ade80;--warn:#fbbf24;--bad:#f87171;--chip:#22304a;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
+body{padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+.wrap{max-width:980px;margin:0 auto;padding:16px}
+h1{font-size:21px;margin:6px 0 4px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+button{font:inherit;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:8px;padding:7px 12px;cursor:pointer}
+button[aria-pressed=&quot;true&quot;]{background:var(--acc);color:#fff;border-color:var(--acc)}
+input[type=range]{flex:1;min-width:200px;accent-color:var(--acc)}
+.yr{font-size:26px;font-weight:700;min-width:110px;color:var(--acc)}
+.phase{font-size:17px;font-weight:700;margin:2px 0 4px}
+.desc{margin:0 0 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+h3{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);margin:0 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--chip);border-radius:999px;padding:3px 9px;font-size:12.5px}
+.chip.off{opacity:.35}
+.loop{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch}
+.step{flex:1 1 130px;border:1px solid var(--line);border-radius:8px;padding:8px;font-size:13px;background:var(--card);transition:background .25s,border-color .25s}
+.step b{display:block;margin-bottom:2px}
+.step.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.step.fail{border-color:var(--bad)}
+.arrow{align-self:center;color:var(--mut)}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.kpi div{border:1px solid var(--line);border-radius:8px;padding:8px}
+.kpi span{display:block;font-size:12px;color:var(--mut)}
+.kpi strong{font-size:17px}
+.note{border-left:3px solid var(--warn);padding:6px 10px;margin-top:10px;font-size:13.5px}
+.note.bad{border-color:var(--bad)}
+.note.ok{border-color:var(--ok)}
+ul{margin:4px 0 0 18px;padding:0;font-size:13.5px}
+li{margin:2px 0}
+.foot{color:var(--mut);font-size:12px;margin-top:8px}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;wrap&quot;&gt;
+  &lt;h1&gt;Delper Group: AI agent orchestration, Year 0 to 40&lt;/h1&gt;
+  &lt;p class=&quot;sub&quot;&gt;Illustrative simulation built from the executive summary (sections 22A to 22D and the debt payoff in 22B-2). Not a forecast. Years 38 to 40 are outside the document&#x27;s model.&lt;/p&gt;
+
+  &lt;div class=&quot;card&quot;&gt;
+    &lt;div class=&quot;ctrl&quot;&gt;
+      &lt;button id=&quot;play&quot; aria-label=&quot;Play or pause&quot;&gt;Play&lt;/button&gt;
+      &lt;input id=&quot;yr&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;40&quot; step=&quot;1&quot; value=&quot;0&quot; aria-label=&quot;Year&quot;&gt;
+      &lt;div class=&quot;yr&quot; id=&quot;yrLabel&quot;&gt;Year 0&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;ctrl&quot; style=&quot;margin-top:10px&quot;&gt;
+      &lt;span style=&quot;font-size:13px;color:var(--mut)&quot;&gt;Scenario:&lt;/span&gt;
+      &lt;button id=&quot;scBase&quot; aria-pressed=&quot;true&quot;&gt;Base case&lt;/button&gt;
+      &lt;button id=&quot;scShort&quot; aria-pressed=&quot;false&quot;&gt;Margin shortfall, Y15 to 22&lt;/button&gt;
+      &lt;span style=&quot;font-size:13px;color:var(--mut);margin-left:8px&quot;&gt;Parameters:&lt;/span&gt;
+      &lt;button id=&quot;pConf&quot; aria-pressed=&quot;true&quot;&gt;Confirmed&lt;/button&gt;
+      &lt;button id=&quot;pUnconf&quot; aria-pressed=&quot;false&quot;&gt;Unconfirmed&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;card&quot;&gt;
+    &lt;div class=&quot;phase&quot; id=&quot;phase&quot;&gt;&lt;/div&gt;
+    &lt;p class=&quot;desc&quot; id=&quot;desc&quot;&gt;&lt;/p&gt;
+    &lt;h3&gt;Orchestration loop for one transaction&lt;/h3&gt;
+    &lt;div class=&quot;loop&quot; id=&quot;loop&quot;&gt;
+      &lt;div class=&quot;step&quot; data-s=&quot;0&quot;&gt;&lt;b&gt;1. Agent proposes&lt;/b&gt;Acts within its register entry&lt;/div&gt;
+      &lt;div class=&quot;arrow&quot;&gt;&amp;rarr;&lt;/div&gt;
+      &lt;div class=&quot;step&quot; data-s=&quot;1&quot;&gt;&lt;b&gt;2. Register and risk check&lt;/b&gt;SentraMesh with Forcepoint&lt;/div&gt;
+      &lt;div class=&quot;arrow&quot;&gt;&amp;rarr;&lt;/div&gt;
+      &lt;div class=&quot;step&quot; data-s=&quot;2&quot;&gt;&lt;b&gt;3. Workflow&lt;/b&gt;Salesforce or MuleSoft&lt;/div&gt;
+      &lt;div class=&quot;arrow&quot;&gt;&amp;rarr;&lt;/div&gt;
+      &lt;div class=&quot;step&quot; data-s=&quot;3&quot;&gt;&lt;b&gt;4. Fail-closed gate&lt;/b&gt;All checks pass?&lt;/div&gt;
+      &lt;div class=&quot;arrow&quot;&gt;&amp;rarr;&lt;/div&gt;
+      &lt;div class=&quot;step&quot; data-s=&quot;4&quot;&gt;&lt;b&gt;5. Settle&lt;/b&gt;SAP S/4HANA, Hyperledger Fabric, Axis escrow&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;step fail&quot; id=&quot;failStep&quot; style=&quot;margin-top:8px;font-size:13px&quot;&gt;&lt;b&gt;Failed or uncertain:&lt;/b&gt; hold, route to a named human owner, log in the WORM audit log. Agents hold no posting authority.&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;grid&quot;&gt;
+    &lt;div class=&quot;card&quot;&gt;
+      &lt;h3&gt;Active agents&lt;/h3&gt;
+      &lt;div class=&quot;chips&quot; id=&quot;agents&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;foot&quot;&gt;Dimmed agents are not yet live in this year. Activation years are a modelling assumption.&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;card&quot;&gt;
+      &lt;h3&gt;Debt and covenant&lt;/h3&gt;
+      &lt;div class=&quot;kpi&quot; id=&quot;kpi&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;note&quot; id=&quot;note&quot;&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;card&quot;&gt;
+    &lt;h3&gt;Human control points this year&lt;/h3&gt;
+    &lt;ul id=&quot;human&quot;&gt;&lt;/ul&gt;
+  &lt;/div&gt;
+
+  &lt;p class=&quot;foot&quot;&gt;Sources: executive summary sections 22A (orchestration layers), 22B-2 (debt agents A14 to A23), 22C (fail-closed gate), 22D (KPIs), 22G (agent register). Dollar figures are from the model.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+const AG={
+ A01:&quot;Partner onboarding&quot;,A02:&quot;Consumer onboarding&quot;,A03:&quot;Support chatbot&quot;,A04:&quot;Sales outreach&quot;,A05:&quot;Settlement and SLA&quot;,
+ A06:&quot;AML, KYC, fraud&quot;,A07:&quot;Ad and survey&quot;,A08:&quot;Compliance monitor&quot;,A09:&quot;Security triage&quot;,A10:&quot;Reconciliation&quot;,
+ A11:&quot;Logistics and tolls&quot;,A12:&quot;Tax and filing&quot;,A13:&quot;ESG reporting&quot;,A14:&quot;Debt service scheduler&quot;,A15:&quot;Pool income monitor&quot;,
+ A16:&quot;DSCR early warning&quot;,A17:&quot;Bulk margin monitor&quot;,A18:&quot;Collections&quot;,A19:&quot;DPR vault LTV&quot;,A20:&quot;Tax data check&quot;,
+ A21:&quot;Debt readiness checker&quot;,A22:&quot;Cash and prepayment&quot;,A23:&quot;Covenant reporting&quot;};
+const PH=[
+ {f:0,t:0,n:&quot;Setup&quot;,d:&quot;Decision record approved (option 1) by the CTO and GK Bharta. Agents are built against the 297-task launch plan in Jira. No live transactions yet.&quot;,
+  live:[],h:[&quot;Joint approval of the agent register&quot;,&quot;Owners confirm thresholds&quot;]},
+ {f:1,t:7,n:&quot;Launch and scale&quot;,d:&quot;Onboarding, KYC, support, sales outreach and settlement agents run on live transactions. Retail GMV reaches its Year 7 target.&quot;,
+  live:[&quot;A01&quot;,&quot;A02&quot;,&quot;A03&quot;,&quot;A04&quot;,&quot;A05&quot;,&quot;A06&quot;,&quot;A07&quot;,&quot;A08&quot;,&quot;A09&quot;,&quot;A10&quot;,&quot;A11&quot;,&quot;A12&quot;,&quot;A13&quot;],
+  h:[&quot;Human approval before outbound sales&quot;,&quot;Dual sign-off above threshold&quot;]},
+ {f:8,t:14,n:&quot;Iron Nexus bond&quot;,d:&quot;The debt agents start. The scheduler and readiness checker hold the Iron Nexus schedule (Years 8 to 22). The DSCR early-warning agent forecasts 12 months ahead. The 48-hour payment lock applies.&quot;,
+  live:[&quot;A14&quot;,&quot;A16&quot;,&quot;A21&quot;,&quot;A23&quot;],h:[&quot;Finance team decides each payment&quot;,&quot;Deterministic gate releases it&quot;]},
+ {f:15,t:22,n:&quot;Margin-critical years&quot;,d:&quot;The margin that carries the payoff is monitored closely. Pool income, bulk margin and collections agents watch for shortfalls.&quot;,
+  live:[&quot;A14&quot;,&quot;A15&quot;,&quot;A16&quot;,&quot;A17&quot;,&quot;A18&quot;,&quot;A21&quot;,&quot;A23&quot;],h:[&quot;Finance decides any response to a shortfall&quot;,&quot;CFO review of covenant position&quot;]},
+ {f:23,t:29,n:&quot;Make in India bond&quot;,d:&quot;A second bond begins in Year 23. Interest-only payments run to Year 29. The cash agent models whether an early prepayment reduces interest.&quot;,
+  live:[&quot;A14&quot;,&quot;A15&quot;,&quot;A16&quot;,&quot;A19&quot;,&quot;A20&quot;,&quot;A21&quot;,&quot;A22&quot;,&quot;A23&quot;],h:[&quot;Prepayment only with approval&quot;,&quot;Tax set-aside decided by finance&quot;]},
+ {f:30,t:37,n:&quot;Repayment&quot;,d:&quot;Principal and interest are repaid. Agents prepare covenant certificates and bondholder reports for review and audit.&quot;,
+  live:[&quot;A14&quot;,&quot;A15&quot;,&quot;A16&quot;,&quot;A19&quot;,&quot;A21&quot;,&quot;A22&quot;,&quot;A23&quot;],h:[&quot;CFO review of each report&quot;,&quot;Big Four audit (PwC, EY)&quot;]},
+ {f:38,t:40,n:&quot;Beyond the model&quot;,d:&quot;Outside the document&#x27;s figures. If the debt is repaid, agents would shift toward monitoring and reporting. Any numbers need new assumptions.&quot;,
+  live:[&quot;A15&quot;,&quot;A23&quot;],h:[&quot;To be defined&quot;]}
+];
+const $=id=&gt;document.getElementById(id);
+let year=0,scen=&quot;base&quot;,conf=true,timer=null,step=0,stepTimer=null;
+function phaseOf(y){return PH.find(p=&gt;y&gt;=p.f&amp;&amp;y&lt;=p.t)}
+function render(){
+  const p=phaseOf(year);
+  $(&quot;yrLabel&quot;).textContent=&quot;Year &quot;+year;
+  $(&quot;phase&quot;).textContent=p.n;
+  $(&quot;desc&quot;).textContent=p.d;
+  const live=new Set(p.live);
+  const ids=Object.keys(AG);
+  const confNote = !conf &amp;&amp; year&gt;=8 ? &quot; (unconfirmed parameters: monitor-only)&quot; : &quot;&quot;;
+  const on=ids.filter(id=&gt;live.has(id)).map(id=&gt;`&lt;span class=&quot;chip&quot;&gt;${id} ${AG[id]}&lt;/span&gt;`);
+  const off=ids.filter(id=&gt;!live.has(id)).map(id=&gt;`&lt;span class=&quot;chip off&quot;&gt;${id} ${AG[id]}&lt;/span&gt;`);
+  $(&quot;agents&quot;).innerHTML=(on.length?on.join(&quot;&quot;):`&lt;span class=&quot;chip off&quot;&gt;No agents live yet&lt;/span&gt;`)+off.join(&quot;&quot;);
+  $(&quot;human&quot;).innerHTML=p.h.map(x=&gt;`&lt;li&gt;${x}&lt;/li&gt;`).join(&quot;&quot;);
+  const inShort = scen===&quot;short&quot; &amp;&amp; year&gt;=15 &amp;&amp; year&lt;=22;
+  $(&quot;kpi&quot;).innerHTML=
+    `&lt;div&gt;&lt;span&gt;Lowest DSCR, Y15 to 22&lt;/span&gt;&lt;strong&gt;${year&gt;=15&amp;&amp;year&lt;=22?&quot;4.64 / 1.99&quot;:&quot;n/a&quot;}&lt;/strong&gt;&lt;/div&gt;`+
+    `&lt;div&gt;&lt;span&gt;Covenant floor&lt;/span&gt;&lt;strong&gt;1.75x&lt;/strong&gt;&lt;/div&gt;`+
+    `&lt;div&gt;&lt;span&gt;Debt flow this year&lt;/span&gt;&lt;strong&gt;${year&gt;=30&amp;&amp;year&lt;=37?&quot;$8.10T P&amp;I&quot;:year&gt;=23&amp;&amp;year&lt;=29?&quot;$1.71T interest&quot;:year&gt;=8&amp;&amp;year&lt;=22?&quot;Iron Nexus&quot;:&quot;-&quot;}&lt;/strong&gt;&lt;/div&gt;`;
+  let note=&quot;&quot;, cls=&quot;note&quot;;
+  if(!conf){cls=&quot;note bad&quot;;note=&quot;Six proposed agent parameters are unconfirmed. In this view, agents monitor and report but do not act.&quot;}
+  else if(inShort){cls=&quot;note bad&quot;;note=&quot;Shortfall scenario: the early-warning agent flags the gap at least 12 months ahead. The agents cannot close it. The response is a finance decision, which the document does not model.&quot;}
+  else if(year&gt;=15&amp;&amp;year&lt;=22){cls=&quot;note ok&quot;;note=&quot;Base case: 4.64 before operating costs, 1.99 after 10%, both above the 1.75x covenant.&quot;}
+  else note=&quot;The debt figures above come from the model. Years without a debt flow show a dash.&quot;;
+  $(&quot;note&quot;).className=cls; $(&quot;note&quot;).textContent=note+confNote;
+  $(&quot;failStep&quot;).style.display = inShort ? &quot;block&quot; : &quot;block&quot;;
+}
+function tickStep(){
+  step=(step+1)%5;
+  document.querySelectorAll(&quot;.step[data-s]&quot;).forEach(el=&gt;el.classList.toggle(&quot;on&quot;,+el.dataset.s===step));
+}
+function setPlay(on){
+  $(&quot;play&quot;).textContent=on?&quot;Pause&quot;:&quot;Play&quot;;
+  $(&quot;play&quot;).setAttribute(&quot;aria-pressed&quot;,String(on));
+  clearInterval(timer); clearInterval(stepTimer);
+  if(on){
+    timer=setInterval(()=&gt;{year=year&gt;=40?0:year+1;$(&quot;yr&quot;).value=year;render()},900);
+    stepTimer=setInterval(tickStep,400);
+  } else {document.querySelectorAll(&quot;.step[data-s]&quot;).forEach(el=&gt;el.classList.remove(&quot;on&quot;))}
+}
+$(&quot;play&quot;).onclick=()=&gt;setPlay(!timer);
+$(&quot;yr&quot;).oninput=e=&gt;{year=+e.target.value;render()};
+$(&quot;scBase&quot;).onclick=()=&gt;{scen=&quot;base&quot;;$(&quot;scBase&quot;).setAttribute(&quot;aria-pressed&quot;,&quot;true&quot;);$(&quot;scShort&quot;).setAttribute(&quot;aria-pressed&quot;,&quot;false&quot;);render()};
+$(&quot;scShort&quot;).onclick=()=&gt;{scen=&quot;short&quot;;$(&quot;scShort&quot;).setAttribute(&quot;aria-pressed&quot;,&quot;true&quot;);$(&quot;scBase&quot;).setAttribute(&quot;aria-pressed&quot;,&quot;false&quot;);render()};
+$(&quot;pConf&quot;).onclick=()=&gt;{conf=true;$(&quot;pConf&quot;).setAttribute(&quot;aria-pressed&quot;,&quot;true&quot;);$(&quot;pUnconf&quot;).setAttribute(&quot;aria-pressed&quot;,&quot;false&quot;);render()};
+$(&quot;pUnconf&quot;).onclick=()=&gt;{conf=false;$(&quot;pUnconf&quot;).setAttribute(&quot;aria-pressed&quot;,&quot;true&quot;);$(&quot;pConf&quot;).setAttribute(&quot;aria-pressed&quot;,&quot;false&quot;);render()};
+render();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+" hidden loading="lazy"></iframe>
+</main>
+<script>
+(function(){
+  var tabs=document.querySelectorAll('.tab');
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      var i=t.getAttribute('data-i');
+      tabs.forEach(function(x){
+        var on=x===t;
+        x.classList.toggle('on',on);
+        x.setAttribute('aria-pressed',on?'true':'false');
+      });
+      document.querySelectorAll('.pane').forEach(function(p){
+        p.hidden=(p.id!=='pane'+i);
+      });
+    });
+  });
+})();
+</script>
+</body></html>
